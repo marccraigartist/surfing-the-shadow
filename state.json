@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "cycleDate": "2026-12-30",
+  "updated": "2026-12-29",
+  "lastEvent": "Website initialized. Daily research cycle begins 30 December 2026, 00:00 London time.",
+  "seed": {
+    "title": "Homometric Observation Systems with Unequal Identification Costs",
+    "note": "Existing manuscript: a finite cyclic example with identical pair laws and different fixed observation costs. Private seed; daily release begins with the next encounter."
+  },
+  "intake": [],
+  "lots": {
+    "canonicalGlyphs": 47,
+    "targetEvaluators": 12,
+    "actualEvaluators": 0,
+    "stage": "Awaiting new encounter",
+    "note": "No new LOTS evaluations have been executed for this cycle.",
+    "policyVersion": "initial",
+    "change": "None yet"
+  },
+  "papers": [],
+  "events": [],
+  "openQuestion": "Can a single cyclic orbit, rather than independent products, sustain a growing identification-cost gap under exact homometry?"
+}
