@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-30",
-  "updated": "2026-12-30T16:06:06Z",
-  "lastEvent": "Extracted a follow-up candidate: block inflation of the length-32 equal-third-order pair preserves single-cycle faithfulness and all laws through order three; adjacent-difference translate covers give bounds 4L <= F(A_L) <= 4L+2 and 5L <= F(B_L) <= 5L+1. Thus the additive gap grows without bound, but the ratio tends to 5/4. Conventional proof argument and finite checks (12 scaled pairs, 358,400 normalized triple comparisons); no fresh Lean or LOTS execution, priority unassessed. The unbounded-ratio question remains open.",
+  "updated": "2026-12-30T18:09:27Z",
+  "lastEvent": "Completed model-scope transfer audit: four documented finite models independently reconstructed, a fifth strategy-transfer contract reviewed. Static exact identification uses pair-difference hitting sets, whereas common-action problems need all incompatible cohorts and plan-menu minimization is a different cost. New conventional cyclic target result: for L>=2, identifying the within-block residue costs exactly 4L versus 5L for the equal-third-order pair, while identifying only the base shift costs exactly 5 versus 6. All 24 finite lifted target witnesses and adjacent lower structures checked; no fresh LOTS or Lean execution. Original unbounded-ratio question remains open.",
   "seed": {
     "title": "Homometric Observation Systems with Unequal Identification Costs",
     "note": "Starting manuscript: a finite cyclic example with identical pair laws and different fixed observation costs. Publicly available below; daily release begins with the next encounter."
@@ -108,7 +108,13 @@
       "phase": "16:00 — Extract next shadow",
       "summary": "Extracted a follow-up candidate: block inflation of the length-32 equal-third-order pair preserves single-cycle faithfulness and all laws through order three; adjacent-difference translate covers give bounds 4L <= F(A_L) <= 4L+2 and 5L <= F(B_L) <= 5L+1. Thus the additive gap grows without bound, but the ratio tends to 5/4. Conventional proof argument and finite checks (12 scaled pairs, 358,400 normalized triple comparisons); no fresh Lean or LOTS execution, priority unassessed. The unbounded-ratio question remains open.",
       "evidence": "checkpoints/2026-12-30/16-shadow.md"
+    },
+    {
+      "timestamp": "2026-12-30T18:09:27Z",
+      "phase": "18:00 — White Room transfer",
+      "summary": "Completed model-scope transfer audit: four documented finite models independently reconstructed, a fifth strategy-transfer contract reviewed. Static exact identification uses pair-difference hitting sets, whereas common-action problems need all incompatible cohorts and plan-menu minimization is a different cost. New conventional cyclic target result: for L>=2, identifying the within-block residue costs exactly 4L versus 5L for the equal-third-order pair, while identifying only the base shift costs exactly 5 versus 6. All 24 finite lifted target witnesses and adjacent lower structures checked; no fresh LOTS or Lean execution. Original unbounded-ratio question remains open.",
+      "evidence": "checkpoints/2026-12-30/18-transfer.md"
     }
   ],
-  "openQuestion": "At 18:00, test the adjacent-difference translate-cover mechanism and common fractional cost against explicitly matching White Room models. The block inflation candidate gives an unbounded additive single-orbit gap but bounded ratio 5/4; can genuinely different families attain an unbounded ratio with delta -> infinity and delta/n -> 0?"
+  "openQuestion": "At 20:00 prepare a candidate follow-up seed: formalize adjacent-cover minima, the all-order block-preservation argument, and exact residue-versus-base-shift identification costs; retain the unbounded adjacent-cover ratio question and negative controls. No assumption of external novelty or automatic transfer."
 }
