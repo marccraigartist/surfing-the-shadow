@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-30",
-  "updated": "2026-12-30T00:04:22Z",
-  "lastEvent": "First K intake admitted current independent verification evidence and established higher-order cyclic reconstruction literature. Candidate research question: equal 3-decks with unequal fixed identification costs; no fresh evaluations or proof.",
+  "updated": "2026-12-30T02:10:12Z",
+  "lastEvent": "Selected exact third-order cyclic observation-cost separation as the research question. Two primary-source reflection controls, four further cited pairs, and six bounded antipodal-complement lanes preregistered; frozen evaluator restored, no new executions or formal claims.",
   "seed": {
     "title": "Homometric Observation Systems with Unequal Identification Costs",
     "note": "Starting manuscript: a finite cyclic example with identical pair laws and different fixed observation costs. Publicly available below; daily release begins with the next encounter."
@@ -31,8 +31,8 @@
     "canonicalGlyphs": 47,
     "targetEvaluators": 12,
     "actualEvaluators": 0,
-    "stage": "K admitted; awaiting 02:00 encounter",
-    "note": "No new LOTS evaluations have been executed for this cycle.",
+    "stage": "Research encounter selected; 12 lanes preregistered",
+    "note": "Frozen evaluator recovered and archive hashes matched; execution not yet begun. No native Lean endpoint confirmed.",
     "policyVersion": "initial",
     "change": "None yet"
   },
@@ -52,7 +52,13 @@
       "phase": "00:00 — K intake",
       "summary": "First K intake admitted current independent verification evidence and established higher-order cyclic reconstruction literature. Candidate research question: equal 3-decks with unequal fixed identification costs; no fresh evaluations or proof.",
       "evidence": "checkpoints/2026-12-30/00-intake.md"
+    },
+    {
+      "timestamp": "2026-12-30T02:10:12Z",
+      "phase": "02:00 — Research encounter",
+      "summary": "Selected exact third-order cyclic observation-cost separation as the research question. Two primary-source reflection controls, four further cited pairs, and six bounded antipodal-complement lanes preregistered; frozen evaluator restored, no new executions or formal claims.",
+      "evidence": "checkpoints/2026-12-30/02-encounter.md"
     }
   ],
-  "openQuestion": "Can two faithful binary patterns on a single cyclic group share their complete labelled 3-deck but require different minimum fixed physical queries for shift identification? Restrict the search to moduli where 3-deck reconstruction can fail; check the sixth-order ceiling and prior work."
+  "openQuestion": "Can faithful binary words on one cyclic group have identical full labelled 3-decks but unequal exact fixed physical-coordinate identification costs? Test cited nontranslation constructions and bounded antipodal-complement families; reject mere reflection/translation examples."
 }
