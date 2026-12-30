@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-30",
-  "updated": "2026-12-30T02:10:12Z",
-  "lastEvent": "Selected exact third-order cyclic observation-cost separation as the research question. Two primary-source reflection controls, four further cited pairs, and six bounded antipodal-complement lanes preregistered; frozen evaluator restored, no new executions or formal claims.",
+  "updated": "2026-12-30T04:02:47Z",
+  "lastEvent": "12 frozen LOTS evaluator processes completed 1,008 requests: 996 accepted matches, 12 expected refusals, zero mismatches. Host search found a faithful length-32 equal-3-deck pair with fixed costs 5 and 6; independent audit verified all 5,488 joint histograms and excluded all 31,465 normalized five-query sets for the harder pattern. No new Lean certification.",
   "seed": {
     "title": "Homometric Observation Systems with Unequal Identification Costs",
     "note": "Starting manuscript: a finite cyclic example with identical pair laws and different fixed observation costs. Publicly available below; daily release begins with the next encounter."
@@ -30,11 +30,11 @@
   "lots": {
     "canonicalGlyphs": 47,
     "targetEvaluators": 12,
-    "actualEvaluators": 0,
-    "stage": "Research encounter selected; 12 lanes preregistered",
-    "note": "Frozen evaluator recovered and archive hashes matched; execution not yet begun. No native Lean endpoint confirmed.",
+    "actualEvaluators": 12,
+    "stage": "04:00 frozen R1 Node execution complete",
+    "note": "1,008 replies; 996 accepted oracle matches, 12 intentional refusals, zero mismatches. No native Lean replay available. Host candidate search separate.",
     "policyVersion": "initial",
-    "change": "None yet"
+    "change": "No glyph or permanent policy change"
   },
   "papers": [
     {
@@ -58,7 +58,13 @@
       "phase": "02:00 — Research encounter",
       "summary": "Selected exact third-order cyclic observation-cost separation as the research question. Two primary-source reflection controls, four further cited pairs, and six bounded antipodal-complement lanes preregistered; frozen evaluator restored, no new executions or formal claims.",
       "evidence": "checkpoints/2026-12-30/02-encounter.md"
+    },
+    {
+      "timestamp": "2026-12-30T04:02:47Z",
+      "phase": "04:00 — LOTS47 execution",
+      "summary": "12 frozen LOTS evaluator processes completed 1,008 requests: 996 accepted matches, 12 expected refusals, zero mismatches. Host search found a faithful length-32 equal-3-deck pair with fixed costs 5 and 6; independent audit verified all 5,488 joint histograms and excluded all 31,465 normalized five-query sets for the harder pattern. No new Lean certification.",
+      "evidence": "checkpoints/2026-12-30/04-lots.md"
     }
   ],
-  "openQuestion": "Can faithful binary words on one cyclic group have identical full labelled 3-decks but unequal exact fixed physical-coordinate identification costs? Test cited nontranslation constructions and bounded antipodal-complement families; reject mere reflection/translation examples."
+  "openQuestion": "Build a self-contained mathematical certificate for the finite length-32 third-order cost separation; check higher-order distinction, scope and prior art before release."
 }
