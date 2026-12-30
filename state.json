@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-30",
-  "updated": "2026-12-30T06:09:42Z",
-  "lastEvent": "Constructed a seven-case mathematical lower-bound certificate for the third-order cyclic separation (fixed 5 versus 6). New two-stage adaptive witness gives depth 5 for both; fourth-order joint law differs. Fresh conventional replay passed; no new Lean compilation or priority claim.",
+  "updated": "2026-12-30T08:06:13Z",
+  "lastEvent": "Cold independent audit passed: all 201,376 five-query sets per pattern and 32,768 ordered triples checked, with 1,024 separating five-sets for A and none for B. Both adaptive costs remain 5. Primary literature confirms fourth-deck sufficiency for power-of-two moduli, making the separation sharp in agreement order there; novelty and Lean verification remain open. Prior 04 receipt hashes match.",
   "seed": {
     "title": "Homometric Observation Systems with Unequal Identification Costs",
     "note": "Starting manuscript: a finite cyclic example with identical pair laws and different fixed observation costs. Publicly available below; daily release begins with the next encounter."
@@ -70,7 +70,13 @@
       "phase": "06:00 — Theorem construction",
       "summary": "Constructed a seven-case mathematical lower-bound certificate for the third-order cyclic separation (fixed 5 versus 6). New two-stage adaptive witness gives depth 5 for both; fourth-order joint law differs. Fresh conventional replay passed; no new Lean compilation or priority claim.",
       "evidence": "checkpoints/2026-12-30/06-theorem.md"
+    },
+    {
+      "timestamp": "2026-12-30T08:06:13Z",
+      "phase": "08:00 — Falsification, priority and scope",
+      "summary": "Cold independent audit passed: all 201,376 five-query sets per pattern and 32,768 ordered triples checked, with 1,024 separating five-sets for A and none for B. Both adaptive costs remain 5. Primary literature confirms fourth-deck sufficiency for power-of-two moduli, making the separation sharp in agreement order there; novelty and Lean verification remain open. Prior 04 receipt hashes match.",
+      "evidence": "checkpoints/2026-12-30/08-falsification.md"
     }
   ],
-  "openQuestion": "Cold-audit the equal-3-deck fixed/adaptive separation and seven-case proof; examine prior art and whether stronger single-orbit gaps are possible below the known sixth-order cutoff."
+  "openQuestion": "Prepare the third-order cyclic separation manuscript and actual available verification; include the established power-of-two fourth-deck ceiling and distinguish known test-cover methods from the finite witness. Longer-term: can the single-orbit fixed-cost ratio grow without bound?"
 }
