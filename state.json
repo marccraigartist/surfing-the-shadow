@@ -1,18 +1,37 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-30",
-  "updated": "2026-12-29",
-  "lastEvent": "Website and starting manuscript available. Daily research cycle begins 30 December 2026 at 00:00 London time.",
+  "updated": "2026-12-30T00:04:22Z",
+  "lastEvent": "First K intake admitted current independent verification evidence and established higher-order cyclic reconstruction literature. Candidate research question: equal 3-decks with unequal fixed identification costs; no fresh evaluations or proof.",
   "seed": {
     "title": "Homometric Observation Systems with Unequal Identification Costs",
     "note": "Starting manuscript: a finite cyclic example with identical pair laws and different fixed observation costs. Publicly available below; daily release begins with the next encounter."
   },
-  "intake": [],
+  "intake": [
+    {
+      "title": "Andrew V. Sutherland — independent verification of constantterm/gln",
+      "url": "https://math.mit.edu/~drew/gln/",
+      "timestamp": "2026-12-29T15:31:00Z",
+      "note": "Primary verification ledger: commit 2e2c0bfdd88e; 5/8 checks passed, comparator still running, 2 no verdict from export size. Statement meaning is a separate audit. No arithmetic result admitted."
+    },
+    {
+      "title": "Keleti and Kolountzakis — On the determination of sets by their triple correlation in finite cyclic groups",
+      "url": "https://arxiv.org/abs/math/0603415",
+      "timestamp": "2006-03-16",
+      "note": "Corollary 1.1 identifies moduli in which equal 3-decks force translation. This removes whole regimes from the unequal identification-cost search."
+    },
+    {
+      "title": "Grünbaum and Moore — The use of higher-order invariants in the determination of generalized Patterson cyclotomic sets",
+      "url": "https://doi.org/10.1107/S0108767394009827",
+      "timestamp": "1995",
+      "note": "Acta Crystallographica A 51, 310–323. The published abstract and Keleti–Kolountzakis §1.1 identify a sixth-order reconstruction ceiling for this cyclic setting."
+    }
+  ],
   "lots": {
     "canonicalGlyphs": 47,
     "targetEvaluators": 12,
     "actualEvaluators": 0,
-    "stage": "Awaiting new encounter",
+    "stage": "K admitted; awaiting 02:00 encounter",
     "note": "No new LOTS evaluations have been executed for this cycle.",
     "policyVersion": "initial",
     "change": "None yet"
@@ -27,6 +46,13 @@
       "proof": "papers/starting-manuscript-evidence.zip"
     }
   ],
-  "events": [],
-  "openQuestion": "Can a single cyclic orbit, rather than independent products, sustain a growing identification-cost gap under exact homometry?"
+  "events": [
+    {
+      "timestamp": "2026-12-30T00:04:22Z",
+      "phase": "00:00 — K intake",
+      "summary": "First K intake admitted current independent verification evidence and established higher-order cyclic reconstruction literature. Candidate research question: equal 3-decks with unequal fixed identification costs; no fresh evaluations or proof.",
+      "evidence": "checkpoints/2026-12-30/00-intake.md"
+    }
+  ],
+  "openQuestion": "Can two faithful binary patterns on a single cyclic group share their complete labelled 3-deck but require different minimum fixed physical queries for shift identification? Restrict the search to moduli where 3-deck reconstruction can fail; check the sixth-order ceiling and prior work."
 }
