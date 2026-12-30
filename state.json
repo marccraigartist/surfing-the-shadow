@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-30",
-  "updated": "2026-12-30T18:09:27Z",
-  "lastEvent": "Completed model-scope transfer audit: four documented finite models independently reconstructed, a fifth strategy-transfer contract reviewed. Static exact identification uses pair-difference hitting sets, whereas common-action problems need all incompatible cohorts and plan-menu minimization is a different cost. New conventional cyclic target result: for L>=2, identifying the within-block residue costs exactly 4L versus 5L for the equal-third-order pair, while identifying only the base shift costs exactly 5 versus 6. All 24 finite lifted target witnesses and adjacent lower structures checked; no fresh LOTS or Lean execution. Original unbounded-ratio question remains open.",
+  "updated": "2026-12-30T20:05:41Z",
+  "lastEvent": "Prepared next research seed, subject to midnight K: exact target-dependent cyclic inflation costs (base 5/6, residue 4L/5L) and finite cover formalization. Fresh conventional exact enumeration passed 150 target-cost cases, 510 inflated deck checks and four cover-control patterns; same-tau length-16 negative control retained. The full-cost additive gap is unbounded but the fixed-base ratio tends to 5/4; unbounded-ratio question open. No fresh LOTS, Lean, K, or release.",
   "seed": {
-    "title": "Homometric Observation Systems with Unequal Identification Costs",
-    "note": "Starting manuscript: a finite cyclic example with identical pair laws and different fixed observation costs. Publicly available below; daily release begins with the next encounter."
+    "title": "Target-dependent exact observation costs under cyclic block inflation",
+    "note": "Candidate next seed (subject to next midnight K): formalize the distinct base-shift and within-block residue costs of the equal-third-order pair, with negative controls. Today's starting and daily manuscripts remain available in Papers."
   },
   "intake": [
     {
@@ -114,7 +114,13 @@
       "phase": "18:00 — White Room transfer",
       "summary": "Completed model-scope transfer audit: four documented finite models independently reconstructed, a fifth strategy-transfer contract reviewed. Static exact identification uses pair-difference hitting sets, whereas common-action problems need all incompatible cohorts and plan-menu minimization is a different cost. New conventional cyclic target result: for L>=2, identifying the within-block residue costs exactly 4L versus 5L for the equal-third-order pair, while identifying only the base shift costs exactly 5 versus 6. All 24 finite lifted target witnesses and adjacent lower structures checked; no fresh LOTS or Lean execution. Original unbounded-ratio question remains open.",
       "evidence": "checkpoints/2026-12-30/18-transfer.md"
+    },
+    {
+      "timestamp": "2026-12-30T20:05:41Z",
+      "phase": "20:00 — Research seed",
+      "summary": "Prepared next research seed, subject to midnight K: exact target-dependent cyclic inflation costs (base 5/6, residue 4L/5L) and finite cover formalization. Fresh conventional exact enumeration passed 150 target-cost cases, 510 inflated deck checks and four cover-control patterns; same-tau length-16 negative control retained. The full-cost additive gap is unbounded but the fixed-base ratio tends to 5/4; unbounded-ratio question open. No fresh LOTS, Lean, K, or release.",
+      "evidence": "checkpoints/2026-12-30/20-seed.md"
     }
   ],
-  "openQuestion": "At 20:00 prepare a candidate follow-up seed: formalize adjacent-cover minima, the all-order block-preservation argument, and exact residue-versus-base-shift identification costs; retain the unbounded adjacent-cover ratio question and negative controls. No assumption of external novelty or automatic transfer."
+  "openQuestion": "Can equal-deck faithful base families have diverging adjacent-disagreement translate-cover ratios? First formalize the finite minima and target-specific inflation equalities, falsify edge cases, and refresh priority checks if the next K encounter admits this question. 22:00 freeze pending."
 }
