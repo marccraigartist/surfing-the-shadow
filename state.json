@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-30",
-  "updated": "2026-12-30T08:06:13Z",
-  "lastEvent": "Cold independent audit passed: all 201,376 five-query sets per pattern and 32,768 ordered triples checked, with 1,024 separating five-sets for A and none for B. Both adaptive costs remain 5. Primary literature confirms fourth-deck sufficiency for power-of-two moduli, making the separation sharp in agreement order there; novelty and Lean verification remain open. Prior 04 receipt hashes match.",
+  "updated": "2026-12-30T10:16:53Z",
+  "lastEvent": "New five-page manuscript and reproducible evidence ready for midday release. Lean 4.35.0-rc2 restored: 17 finite certificate declarations compiled with zero axiom dependencies; both kernel checkers passed two modules each. Independent Python certificates matched, PDF rendered and archive passed integrity. General mathematical reductions remain ordinary proofs. No fresh LOTS calls or priority claim.",
   "seed": {
     "title": "Homometric Observation Systems with Unequal Identification Costs",
     "note": "Starting manuscript: a finite cyclic example with identical pair laws and different fixed observation costs. Publicly available below; daily release begins with the next encounter."
@@ -76,7 +76,13 @@
       "phase": "08:00 — Falsification, priority and scope",
       "summary": "Cold independent audit passed: all 201,376 five-query sets per pattern and 32,768 ordered triples checked, with 1,024 separating five-sets for A and none for B. Both adaptive costs remain 5. Primary literature confirms fourth-deck sufficiency for power-of-two moduli, making the separation sharp in agreement order there; novelty and Lean verification remain open. Prior 04 receipt hashes match.",
       "evidence": "checkpoints/2026-12-30/08-falsification.md"
+    },
+    {
+      "timestamp": "2026-12-30T10:16:53Z",
+      "phase": "10:00 — Manuscript and verification",
+      "summary": "New five-page manuscript and reproducible evidence ready for midday release. Lean 4.35.0-rc2 restored: 17 finite certificate declarations compiled with zero axiom dependencies; both kernel checkers passed two modules each. Independent Python certificates matched, PDF rendered and archive passed integrity. General mathematical reductions remain ordinary proofs. No fresh LOTS calls or priority claim.",
+      "evidence": "checkpoints/2026-12-30/10-manuscript.md"
     }
   ],
-  "openQuestion": "Prepare the third-order cyclic separation manuscript and actual available verification; include the established power-of-two fourth-deck ceiling and distinguish known test-cover methods from the finite witness. Longer-term: can the single-orbit fixed-cost ratio grow without bound?"
+  "openQuestion": "Release the prepared third-order cyclic identification manuscript and public replication archive at midday if delivery is verified; retain initial paper. Longer term, can the fixed-cost ratio grow without bound in a single cyclic orbit?"
 }
