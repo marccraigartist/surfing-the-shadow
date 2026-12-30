@@ -18,9 +18,9 @@ For general binary words, inclusion–exclusion converts the full 3-deck into al
 
 ## Preregistered finite investigation
 
-Twelve distinct execution lanes are planned for the next encounter: six source-example lanes and six bounded antipodal-complement searches. The latter cover even orders 12 through 32, grouped by adjacent even orders. Conventional exact bit-mask test-cover searches will use a finite declared budget; a timed-out search will retain bounds, not an asserted optimum. The native LOTS operations ACT, WINDOW, DEBT, GATHER and CAPACITY will be tested on exact count vectors and observation fibres; legal inputs, explicit refusal controls and independent oracle outputs will be logged. A glyph's execution does not determine mathematical priority or replace the exhaustive lower-bound proof.
+Twelve distinct execution lanes are planned for the next encounter: six source-example lanes and six bounded antipodal-complement searches. The latter cover even orders 12 through 32, grouped by adjacent even orders. Conventional exact bit-mask test-cover searches will use a finite declared budget; a timed-out search will retain bounds, not an asserted optimum. The frozen registered LOTS operations ACT, WINDOW, DEBT, GATHER and CAPACITY will be tested on exact count vectors and observation fibres; legal inputs, explicit refusal controls and independent oracle outputs will be logged. A glyph's execution does not determine mathematical priority or replace the exhaustive lower-bound proof.
 
-The canonical evaluator files have been recovered and their seven relevant archive hashes verified. The earlier seed archive passed its 23 manifest checks. Both facts are integrity checks, not new proofs. No new LOTS counts until actually executed.
+The canonical evaluator files have been recovered and their seven relevant archive hashes verified. The earlier seed archive passed its 23 manifest checks. Both facts are integrity checks, not new proofs. Node is available; no Lean executable or checker was found on PATH at this phase. No new LOTS counts until actually executed.
 
 ## Evidence and next step
 
