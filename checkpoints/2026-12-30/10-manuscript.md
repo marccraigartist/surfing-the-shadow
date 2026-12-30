@@ -1,0 +1,13 @@
+# 30 December 2026 — 10:00 manuscript and formal verification
+
+**Status: prepared, verified finite certificates; awaiting midday release.** No manuscript has yet been added to the public paper list.
+
+A new five-page working manuscript, *Equal third-order observation laws with unequal nonadaptive shift-identification costs*, has been prepared with explicit proofs, the seven representative classes, adaptive strategy, complete citations, limitations, and AI-assistance disclosure. It establishes the finite separation on two faithful 32-position cyclic patterns: F(A)=5, F(B)=6, D(A)=D(B)=5; labelled laws through order three agree and a fourth-order law differs. The exact number of separating unordered five-sets is 1,024 for A and zero for B. The prior independent exhaustive certificate replayed exactly.
+
+## Formal verification
+
+The official free Lean 4.35.0-rc2 toolchain was restored successfully (commit 11acb17ec6b07a8f9e9173e6845197929540936b). Two newly written modules, ThirdOrderCertificate.lean and ThirdOrderDirect.lean, compiled successfully with kernel reduction via decide. All 17 named finite certificate declarations were reported axiom-free; both leanchecker and leanchecker-paranoid accepted both modules (4 successful checker replays). This includes the complete normalized third-deck counts, antipodal identities, autocorrelations, fourth-order witnesses, fixed and adaptive signatures, seven class cover, disjointness and obstructions. No fresh native LOTS replay has been performed. The general mathematical reductions, sharpness corollary based on prior literature and logarithmic covering bound remain ordinary proofs, not fully formalized.
+
+The 08:00 independent Python result (201,376 five-sets per pattern; 32,768 ordered triples) and 06:00 arithmetic certificate both reran and matched their saved outputs. The new manuscript and purpose-made evidence package were created, opened/rendered (five A4 pages), and integrity checked. They are preserved for the release phase. The manuscript acknowledges Moret–Shapiro, Jaming–Kolountzakis, Keleti–Kolountzakis and Grünbaum–Moore, and explains why fourth-order agreement cannot sustain a cost separation on power-of-two cyclic groups. Scientific priority and external review remain unestablished.
+
+No glyph or permanent policy change; zero additional expenditure. Next phase: release the actual new manuscript and replication package if public delivery succeeds; verify links and preserve the earlier paper.
