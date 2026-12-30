@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-30",
-  "updated": "2026-12-30T14:07:46Z",
-  "lastEvent": "Adopted research-selection policy 2026-12-30-r1: distinguish equal observation decks from equal identification costs, add explicit cost-equivalence, nonfaithfulness and higher-order controls, and apply known reconstruction obstructions only within their hypotheses. Six conventional regression cases passed; 254 request templates prepared, not executed. All seven frozen evaluator-file hashes match 04:00. No glyph change, new LOTS replies, Lean compilation or K admission.",
+  "updated": "2026-12-30T16:06:06Z",
+  "lastEvent": "Extracted a follow-up candidate: block inflation of the length-32 equal-third-order pair preserves single-cycle faithfulness and all laws through order three; adjacent-difference translate covers give bounds 4L <= F(A_L) <= 4L+2 and 5L <= F(B_L) <= 5L+1. Thus the additive gap grows without bound, but the ratio tends to 5/4. Conventional proof argument and finite checks (12 scaled pairs, 358,400 normalized triple comparisons); no fresh Lean or LOTS execution, priority unassessed. The unbounded-ratio question remains open.",
   "seed": {
     "title": "Homometric Observation Systems with Unequal Identification Costs",
     "note": "Starting manuscript: a finite cyclic example with identical pair laws and different fixed observation costs. Publicly available below; daily release begins with the next encounter."
@@ -102,7 +102,13 @@
       "phase": "14:00 — LOTS47 research feedback",
       "summary": "Adopted research-selection policy 2026-12-30-r1: distinguish equal observation decks from equal identification costs, add explicit cost-equivalence, nonfaithfulness and higher-order controls, and apply known reconstruction obstructions only within their hypotheses. Six conventional regression cases passed; 254 request templates prepared, not executed. All seven frozen evaluator-file hashes match 04:00. No glyph change, new LOTS replies, Lean compilation or K admission.",
       "evidence": "checkpoints/2026-12-30/14-feedback.md"
+    },
+    {
+      "timestamp": "2026-12-30T16:06:06Z",
+      "phase": "16:00 — Extract next shadow",
+      "summary": "Extracted a follow-up candidate: block inflation of the length-32 equal-third-order pair preserves single-cycle faithfulness and all laws through order three; adjacent-difference translate covers give bounds 4L <= F(A_L) <= 4L+2 and 5L <= F(B_L) <= 5L+1. Thus the additive gap grows without bound, but the ratio tends to 5/4. Conventional proof argument and finite checks (12 scaled pairs, 358,400 normalized triple comparisons); no fresh Lean or LOTS execution, priority unassessed. The unbounded-ratio question remains open.",
+      "evidence": "checkpoints/2026-12-30/16-shadow.md"
     }
   ],
-  "openQuestion": "At 16:00, isolate the next shadow: can the fixed-cost ratio grow without bound for faithful homometric single cyclic orbits? Separate this from the stronger third-order condition and known deck-reconstruction ceilings."
+  "openQuestion": "At 18:00, test the adjacent-difference translate-cover mechanism and common fractional cost against explicitly matching White Room models. The block inflation candidate gives an unbounded additive single-orbit gap but bounded ratio 5/4; can genuinely different families attain an unbounded ratio with delta -> infinity and delta/n -> 0?"
 }
