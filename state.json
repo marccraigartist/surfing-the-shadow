@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-31",
-  "updated": "2026-12-31T18:03:50Z",
-  "lastEvent": "Transferred the ordered-threshold shared-menu result to arbitrary finite fixed-point-free deterministic transitions with a common unit-cost test catalogue. Exact eventual F_L=R_L=Lτ iff the union of minimum transition-edge covers separates all base states and some minimum cover separates every fibre of T. Two explicit obstructions give F_L=R_L+1 for all L≥2, including five merging-future states despite globally separating minimum menus. Conventional written proof and finite checks on 7,809 map/catalogue pairs; 11,025 full-menu checks, 23,427 threshold checks, 9,900 impossible minimum menus. No fresh LOTS or Lean; no universal law or priority claim. £0 extra.",
+  "updated": "2026-12-31T20:14:35Z",
+  "lastEvent": "Prepared next seed with an exact eventual-excess characterization by a finite collision automaton, monotonicity under minimum-cover insertion, and unbounded additive identification excess in both reversible and merging histories. Four-state obstruction shows fibre and union lower bound γ can undercount timing; m disjoint copies yield R=mL, F=mL+2m, γ=m, so timing surcharge grows without bound. 7,809 finite map/catalogue cases analysed, 186 strict γ gaps, 16,614 insertion witnesses and 146 independent fixed-length exact checks; larger family tests passed. Conventional proof and computation only; no fresh LOTS or Lean, no single-cycle homometric or priority claim. £0 extra.",
   "seed": {
-    "title": "Ordered-transition shared-menu criterion and merging-future obstruction",
-    "note": "Two necessary and sufficient conditions for eventual full identification at threshold cost: jointly separating union of minimum edge covers, and a minimum cover separating fibres of T. Proven on paper, no fresh Lean. For reversible transitions the fibre condition is vacuous; explicit two-cycle and five-state irreversible obstructions cost one extra test."
+    "title": "The price of the order of remembering",
+    "note": "Exact eventual excess via a collision automaton; arbitrary timing surcharge E−γ=m in disjoint finite transitions. When all minimum-cover tests jointly separate the base, eventual E=α−τ. New question is the earliest length at which eventual optimum is reached and which structural restrictions force γ exact. Original single-orbit homometric ratio unresolved; conventional proof candidates, no fresh Lean."
   },
   "intake": [
     {
@@ -194,7 +194,13 @@
       "phase": "18:00 — Transfer to White Room models",
       "summary": "Transferred the ordered-threshold shared-menu result to arbitrary finite fixed-point-free deterministic transitions with a common unit-cost test catalogue. Exact eventual F_L=R_L=Lτ iff the union of minimum transition-edge covers separates all base states and some minimum cover separates every fibre of T. Two explicit obstructions give F_L=R_L+1 for all L≥2, including five merging-future states despite globally separating minimum menus. Conventional written proof and finite checks on 7,809 map/catalogue pairs; 11,025 full-menu checks, 23,427 threshold checks, 9,900 impossible minimum menus. No fresh LOTS or Lean; no universal law or priority claim. £0 extra.",
       "evidence": "checkpoints/2026-12-31/18-transfer.md"
+    },
+    {
+      "timestamp": "2026-12-31T20:14:35Z",
+      "phase": "20:00 — Prepare next research seed",
+      "summary": "Prepared next seed with an exact eventual-excess characterization by a finite collision automaton, monotonicity under minimum-cover insertion, and unbounded additive identification excess in both reversible and merging histories. Four-state obstruction shows fibre and union lower bound γ can undercount timing; m disjoint copies yield R=mL, F=mL+2m, γ=m, so timing surcharge grows without bound. 7,809 finite map/catalogue cases analysed, 186 strict γ gaps, 16,614 insertion witnesses and 146 independent fixed-length exact checks; larger family tests passed. Conventional proof and computation only; no fresh LOTS or Lean, no single-cycle homometric or priority claim. £0 extra.",
+      "evidence": "checkpoints/2026-12-31/20-seed.md"
     }
   ],
-  "openQuestion": "20:00 prepare the next seed: can the excess F_L−R_L be arbitrarily large for fixed-point-free transitions, and can it be characterized by the minimum added tests needed for collective separation and fibre separation? Compare with the original cyclic orbit ratio and minimal inflation threshold; preserve failed cases and distinguish cost targets."
+  "openQuestion": "22:00 freeze today's exact evidence and unresolved targets. Seek the next external encounter without admitting tomorrow's K early. Candidate next seed: minimum inflation length for eventual optimum and sharper bounds than the finite subset automaton; how far can these transfer to translated tests on a single cyclic orbit? Preserve 186 timing counterexamples, original homometric ratio and priority gaps."
 }
