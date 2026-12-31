@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-31",
-  "updated": "2026-12-31T16:03:05Z",
-  "lastEvent": "Extracted a stronger exact shared-menu candidate: for a faithful binary base word, cycling p minimum adjacent covers whose union separates all base shifts yields full identification F_L=R_L=Lτ for L≥max(2,3p−2); duplicating a cover lane extends any lower-bound full witness indefinitely. For the published pair, exact costs 2L vs 3L at d=3 for L≥6, and 4L vs 3L at d=13 for L≥3. Conventional written proof; 416 small and 24 published above-bound constructions passed, 1,440 insertion checks; below-bound failures preserved. No fresh Lean or LOTS execution, priority unresolved, ratio remains bounded. £0 extra.",
+  "updated": "2026-12-31T18:03:50Z",
+  "lastEvent": "Transferred the ordered-threshold shared-menu result to arbitrary finite fixed-point-free deterministic transitions with a common unit-cost test catalogue. Exact eventual F_L=R_L=Lτ iff the union of minimum transition-edge covers separates all base states and some minimum cover separates every fibre of T. Two explicit obstructions give F_L=R_L+1 for all L≥2, including five merging-future states despite globally separating minimum menus. Conventional written proof and finite checks on 7,809 map/catalogue pairs; 11,025 full-menu checks, 23,427 threshold checks, 9,900 impossible minimum menus. No fresh LOTS or Lean; no universal law or priority claim. £0 extra.",
   "seed": {
-    "title": "Candidate exact shared-menu law: full identity at residue cost",
-    "note": "Periodically alternate minimum adjacent covers with jointly separating union; threshold L≥max(2,3p−2). Direct finite witnesses plus duplication sharpen the published pair's exact full costs. Conventional proof candidate, not fresh Lean verification; no change to released paper."
+    "title": "Ordered-transition shared-menu criterion and merging-future obstruction",
+    "note": "Two necessary and sufficient conditions for eventual full identification at threshold cost: jointly separating union of minimum edge covers, and a minimum cover separating fibres of T. Proven on paper, no fresh Lean. For reversible transitions the fibre condition is vacuous; explicit two-cycle and five-state irreversible obstructions cost one extra test."
   },
   "intake": [
     {
@@ -188,7 +188,13 @@
       "phase": "16:00 — Extract next shadow",
       "summary": "Extracted a stronger exact shared-menu candidate: for a faithful binary base word, cycling p minimum adjacent covers whose union separates all base shifts yields full identification F_L=R_L=Lτ for L≥max(2,3p−2); duplicating a cover lane extends any lower-bound full witness indefinitely. For the published pair, exact costs 2L vs 3L at d=3 for L≥6, and 4L vs 3L at d=13 for L≥3. Conventional written proof; 416 small and 24 published above-bound constructions passed, 1,440 insertion checks; below-bound failures preserved. No fresh Lean or LOTS execution, priority unresolved, ratio remains bounded. £0 extra.",
       "evidence": "checkpoints/2026-12-31/16-shadow.md"
+    },
+    {
+      "timestamp": "2026-12-31T18:03:50Z",
+      "phase": "18:00 — Transfer to White Room models",
+      "summary": "Transferred the ordered-threshold shared-menu result to arbitrary finite fixed-point-free deterministic transitions with a common unit-cost test catalogue. Exact eventual F_L=R_L=Lτ iff the union of minimum transition-edge covers separates all base states and some minimum cover separates every fibre of T. Two explicit obstructions give F_L=R_L+1 for all L≥2, including five merging-future states despite globally separating minimum menus. Conventional written proof and finite checks on 7,809 map/catalogue pairs; 11,025 full-menu checks, 23,427 threshold checks, 9,900 impossible minimum menus. No fresh LOTS or Lean; no universal law or priority claim. £0 extra.",
+      "evidence": "checkpoints/2026-12-31/18-transfer.md"
     }
   ],
-  "openQuestion": "18:00 transfer: identify the precise information, graph/test-cover and reversible/collective-action contracts in the White Rooms that support a shared-menu construction. Test whether local cover plus global union suffices outside the cyclic ordered-threshold model, and preserve counterexamples. Least inflation threshold and unbounded single-orbit ratio remain open."
+  "openQuestion": "20:00 prepare the next seed: can the excess F_L−R_L be arbitrarily large for fixed-point-free transitions, and can it be characterized by the minimum added tests needed for collective separation and fibre separation? Compare with the original cyclic orbit ratio and minimal inflation threshold; preserve failed cases and distinguish cost targets."
 }
