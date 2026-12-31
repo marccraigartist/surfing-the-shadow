@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-31",
-  "updated": "2026-12-31T20:14:35Z",
-  "lastEvent": "Prepared next seed with an exact eventual-excess characterization by a finite collision automaton, monotonicity under minimum-cover insertion, and unbounded additive identification excess in both reversible and merging histories. Four-state obstruction shows fibre and union lower bound γ can undercount timing; m disjoint copies yield R=mL, F=mL+2m, γ=m, so timing surcharge grows without bound. 7,809 finite map/catalogue cases analysed, 186 strict γ gaps, 16,614 insertion witnesses and 146 independent fixed-length exact checks; larger family tests passed. Conventional proof and computation only; no fresh LOTS or Lean, no single-cycle homometric or priority claim. £0 extra.",
+  "updated": "2026-12-31T22:05:17Z",
+  "lastEvent": "Closed the 31 December cycle by freezing all eleven prior dated checkpoints and rechecking their blob hashes; the released six-page PDF and ZIP matched noon SHA-256 hashes, ZIP's 13 manifest entries and embedded PDF verified. 142 entries in available local 04/06/18/20 evidence manifests rechecked; all 186 timing countermodels retained. Three primary bibliographic leads on partially ordered automata and test-cover parameterization identified for future review, not admitted as K; current intake, paper list and 12 actual evaluator receipts unchanged. Unbounded single-cycle ratio, least inflation length, full prior-art and Lean verification remain open. No new experiment, glyph changes or expenditure.",
   "seed": {
     "title": "The price of the order of remembering",
     "note": "Exact eventual excess via a collision automaton; arbitrary timing surcharge E−γ=m in disjoint finite transitions. When all minimum-cover tests jointly separate the base, eventual E=α−τ. New question is the earliest length at which eventual optimum is reached and which structural restrictions force γ exact. Original single-orbit homometric ratio unresolved; conventional proof candidates, no fresh Lean."
@@ -200,7 +200,13 @@
       "phase": "20:00 — Prepare next research seed",
       "summary": "Prepared next seed with an exact eventual-excess characterization by a finite collision automaton, monotonicity under minimum-cover insertion, and unbounded additive identification excess in both reversible and merging histories. Four-state obstruction shows fibre and union lower bound γ can undercount timing; m disjoint copies yield R=mL, F=mL+2m, γ=m, so timing surcharge grows without bound. 7,809 finite map/catalogue cases analysed, 186 strict γ gaps, 16,614 insertion witnesses and 146 independent fixed-length exact checks; larger family tests passed. Conventional proof and computation only; no fresh LOTS or Lean, no single-cycle homometric or priority claim. £0 extra.",
       "evidence": "checkpoints/2026-12-31/20-seed.md"
+    },
+    {
+      "timestamp": "2026-12-31T22:05:17Z",
+      "phase": "22:00 — Evidence freeze and outside encounter leads",
+      "summary": "Closed the 31 December cycle by freezing all eleven prior dated checkpoints and rechecking their blob hashes; the released six-page PDF and ZIP matched noon SHA-256 hashes, ZIP's 13 manifest entries and embedded PDF verified. 142 entries in available local 04/06/18/20 evidence manifests rechecked; all 186 timing countermodels retained. Three primary bibliographic leads on partially ordered automata and test-cover parameterization identified for future review, not admitted as K; current intake, paper list and 12 actual evaluator receipts unchanged. Unbounded single-cycle ratio, least inflation length, full prior-art and Lean verification remain open. No new experiment, glyph changes or expenditure.",
+      "evidence": "checkpoints/2026-12-31/22-freeze.md"
     }
   ],
-  "openQuestion": "22:00 freeze today's exact evidence and unresolved targets. Seek the next external encounter without admitting tomorrow's K early. Candidate next seed: minimum inflation length for eventual optimum and sharper bounds than the finite subset automaton; how far can these transfer to translated tests on a single cyclic orbit? Preserve 186 timing counterexamples, original homometric ratio and priority gaps."
+  "openQuestion": "00:00 on 1 January: admit fresh attributed K from new external sources and user links, consider disconfirming evidence and the preserved leads without prejudging selection. Candidate unresolved seeds: least inflation length for eventual optimum, tighter collision-automaton bounds, validity of the union/fibre lower bound under restricted cyclic translated tests, and unbounded single-cycle homometric full-identification ratio. Reset today's evaluator counts only upon new intake; preserve prior receipts and papers."
 }
