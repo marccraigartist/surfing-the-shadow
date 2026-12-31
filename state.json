@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-31",
-  "updated": "2026-12-31T10:07:02Z",
-  "lastEvent": "New six-page manuscript and reproducible evidence package prepared privately for noon release. Exact R=Lτ_d, single-orbit additive ranking reversal and scope countermodels proved conventionally; four independent Python scripts freshly replayed with identical outputs. Citations, prior work, limitations and AI-assistance statement included; PDF compiled and rendered. Lean and both checkers unavailable, no fresh formal certificate or new LOTS run. Paper list, glyphs and earlier records unchanged; £0 extra.",
+  "updated": "2026-12-31T12:02:35Z",
+  "lastEvent": "New six-page working paper released: exact residue cost R=Lτ_d; equal third-order laws retained after block inflation; d=3 costs 2L vs 3L, d=13 costs 4L vs 3L, and strict full-shift ranking reversal for L≥7 with unbounded additive gaps only. PDF and replication archive opened, hash/manifest verified, committed binary files read back byte-identical. Conventional proofs and finite enumeration; no fresh Lean verification or peer review, no priority claim. Previous releases preserved; £0 extra.",
   "seed": {
-    "title": "Exact residue-identification costs in block-inflated cyclic observation systems",
-    "note": "Six-page manuscript ready for midday release subject to final file/hash verification. Written exact target-cost proof and reproducible conventional certificates, no new Lean verification. Equal third-order laws persist; opposite costs 2L vs 3L and 4L vs 3L, full ranking reversal L≥7; additive not ratio divergence."
+    "title": "Released: exact residue-identification costs in block-inflated cyclic observation systems",
+    "note": "Today's paper and replication evidence are committed and byte-verified. R=L τ_d; rank reversal 2L vs 3L and 4L vs 3L, full strict reversal for L≥7. Additive gaps diverge; ratios finite. The necessary adjacent-cover condition is insufficient for arbitrary menus; the common-cover construction succeeds."
   },
   "intake": [
     {
@@ -52,6 +52,14 @@
       "summary": "Two faithful length-32 cyclic patterns agree in all labelled joint observation laws through order three, yet fixed identification costs are 5 and 6; both adaptive costs are 5. Sharp agreement order for power-of-two moduli by established reconstruction theory. Concrete finite certificates verified; general arguments are conventional proofs.",
       "pdf": "papers/2026-12-30-third-order-identification.pdf",
       "proof": "papers/2026-12-30-third-order-identification-evidence.zip"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "Working paper · conventional proofs and finite enumeration",
+      "title": "Exact residue-identification costs in block-inflated cyclic observation systems",
+      "summary": "An exact target-cost law R=Lτ_d links fixed residue recovery to translate covers, preserving equal third-order laws and reversing cost rankings with unbounded additive gaps in single cyclic orbits. Full-cost bounds and counterexamples delimit the model. Conventional proofs with reproducible finite checks; no fresh Lean certificate.",
+      "pdf": "papers/2026-12-31-block-inflation.pdf",
+      "proof": "papers/2026-12-31-block-inflation-evidence.zip"
     }
   ],
   "events": [
@@ -162,7 +170,13 @@
       "phase": "10:00 — manuscript and verification",
       "summary": "New six-page manuscript and reproducible evidence package prepared privately for noon release. Exact R=Lτ_d, single-orbit additive ranking reversal and scope countermodels proved conventionally; four independent Python scripts freshly replayed with identical outputs. Citations, prior work, limitations and AI-assistance statement included; PDF compiled and rendered. Lean and both checkers unavailable, no fresh formal certificate or new LOTS run. Paper list, glyphs and earlier records unchanged; £0 extra.",
       "evidence": "checkpoints/2026-12-31/10-manuscript.md"
+    },
+    {
+      "timestamp": "2026-12-31T12:02:35Z",
+      "phase": "12:00 — paper release",
+      "summary": "New six-page working paper released: exact residue cost R=Lτ_d; equal third-order laws retained after block inflation; d=3 costs 2L vs 3L, d=13 costs 4L vs 3L, and strict full-shift ranking reversal for L≥7 with unbounded additive gaps only. PDF and replication archive opened, hash/manifest verified, committed binary files read back byte-identical. Conventional proofs and finite enumeration; no fresh Lean verification or peer review, no priority claim. Previous releases preserved; £0 extra.",
+      "evidence": "checkpoints/2026-12-31/12-release.md"
     }
   ],
-  "openQuestion": "12:00 verify paper and evidence package checksums and PDF usability; publish unique dated working paper only if ready, explicitly conventional proofs and no new Lean certificate. Unbounded full-cost ratio and optimal sharing of target menus remain unresolved in programme."
+  "openQuestion": "14:00 feedback: which LOTS47 selection-policy tests should distinguish necessary adjacent obligations from sufficient global cross-target separation? Preserve previous policy and glyph meanings; unbounded full-cost ratio and optimal shared menus remain unresolved."
 }
