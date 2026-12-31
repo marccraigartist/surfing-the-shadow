@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-31",
-  "updated": "2026-12-31T06:02:48Z",
-  "lastEvent": "Written proof of exact residue-only cost R=Lτ_d for block-inflated cyclic words, including the carry and constant cases; labelled laws through any given order are preserved. For the equal-third-order 32-cycle pair, costs reverse from 2L vs 3L (d=3) to 4L vs 3L (d=13). Full-shift bounds imply strict reversal for L≥7 and divergent additive gaps in single cyclic orbits, not unbounded ratios. Independent Python: 186 small residue contracts, 120 additional base/full tests, 816 lower-menu exclusions and 190,464 normalized inflated triple offsets passed. No new Lean certificate, LOTS execution or priority claim.",
+  "updated": "2026-12-31T08:11:39Z",
+  "lastEvent": "Cold audit retained R=Lτ_d and the single-orbit ranking reversal. Found an explicit counterexample: an optimal-size menu separates every adjacent shift yet fails residue recovery; common-cover construction is essential. Strict examples show neither full-cost bound is always exact. Rechecked 222,341 distinct lower menus across all archived primary/secondary cover cases, 386 small residue contracts, 26,624 direct full triple histograms and 71,680 conditional histograms; no theorem discrepancy. Fourth-order disagreement survives inflation. Established test-cover, translate-cover, hidden-shift and deck theory credited; priority unresolved. No new LOTS or Lean execution.",
   "seed": {
-    "title": "Exact residue-cost law and reversible single-orbit identification gaps",
-    "note": "Ordinary proof: R(h)=Lτ_d for L≥2; F(h) is between max(F(f),Lτ_d) and F(f)+Lτ_d for faithful nonconstant base words. Equal third-order laws survive common unit relabelling and inflation. A/B residue costs 2L/3L at d=3 and 4L/3L at d=13. Full-shift strict reversal for L≥7 follows; no unbounded-ratio or priority claim."
+    "title": "Audited exact residue-cost law and single-orbit ranking reversal",
+    "note": "R=Lτ_d (L≥2); signed full-shift gaps diverge for common reindexings d=3 and d=13, with bounded limiting ratios. Adjacent separation is necessary but not sufficient for arbitrary menus (explicit 10-site counterexample); common block menu provides sufficiency. Direct tests and original literature audit passed within stated scope; priority and Lean certification pending."
   },
   "intake": [
     {
@@ -150,7 +150,13 @@
       "phase": "06:00 — theorem and counterexample",
       "summary": "Written proof of exact residue-only cost R=Lτ_d for block-inflated cyclic words, including the carry and constant cases; labelled laws through any given order are preserved. For the equal-third-order 32-cycle pair, costs reverse from 2L vs 3L (d=3) to 4L vs 3L (d=13). Full-shift bounds imply strict reversal for L≥7 and divergent additive gaps in single cyclic orbits, not unbounded ratios. Independent Python: 186 small residue contracts, 120 additional base/full tests, 816 lower-menu exclusions and 190,464 normalized inflated triple offsets passed. No new Lean certificate, LOTS execution or priority claim.",
       "evidence": "checkpoints/2026-12-31/06-theorem.md"
+    },
+    {
+      "timestamp": "2026-12-31T08:11:39Z",
+      "phase": "08:00 — falsification, priority and scope",
+      "summary": "Cold audit retained R=Lτ_d and the single-orbit ranking reversal. Found an explicit counterexample: an optimal-size menu separates every adjacent shift yet fails residue recovery; common-cover construction is essential. Strict examples show neither full-cost bound is always exact. Rechecked 222,341 distinct lower menus across all archived primary/secondary cover cases, 386 small residue contracts, 26,624 direct full triple histograms and 71,680 conditional histograms; no theorem discrepancy. Fourth-order disagreement survives inflation. Established test-cover, translate-cover, hidden-shift and deck theory credited; priority unresolved. No new LOTS or Lean execution.",
+      "evidence": "checkpoints/2026-12-31/08-audit.md"
     }
   ],
-  "openQuestion": "08:00 cold-audit target contract, carry conditioning, finite cover certificates, and full-shift gap bounds; search original literature on cyclic target/test covers, block inflation and higher-order homometry. General unbounded full-cost ratio still open; Lean verification pending availability."
+  "openQuestion": "10:00 prepare stand-alone conventional manuscript with exact R theorem, full cost bounds and reversal, adjacent-only counterexample, prior literature and reproducible certificates. Attempt actual Lean compilation and both checkers where available; label unformalised claims. General unbounded full-cost ratio remains unresolved in programme."
 }
