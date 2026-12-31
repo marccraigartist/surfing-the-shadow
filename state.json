@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-31",
-  "updated": "2026-12-31T02:07:49Z",
-  "lastEvent": "Selected unit-step translate-cover profiles and target-specific cyclic block inflation, with strict ranking reversal as a falsifiable question. Preregistered 12 distinct evaluator lanes, 996 requests (12 intentional refusals), 19 cases, and a separate bounded host sweep of 48 prior candidate pairs. Starting length-16 pair matches Erickson–Jones Type F; seven frozen evaluator files match original and prior archives. No new LOTS executions, profile results, Lean claims, or glyph changes.",
+  "updated": "2026-12-31T04:07:14Z",
+  "lastEvent": "12 distinct frozen R1 Node LOTS47 evaluator processes ran all 996 preregistered requests; 984 oracle matches, 12 intentional refusals, zero mismatches. Separate exact conventional baseline found strict unit-step cover-cost reversal on the published equal-third-order 32-cycle pair (d=3: 2 vs 3; d=13: 4 vs 3). All eight costs per member certified by finite enumeration; 6,052 independent unnormalized exclusions and witnesses passed. Bounded host sweep: 40/48 recorded candidate pairs reverse, all faithful/equal third-deck, no universal-frequency or priority claim. No native Lean replay, new formal proof, paper or glyph changes.",
   "seed": {
-    "title": "Unit-step translate-cover profiles and exact residue identification",
-    "note": "Selected 02:00 contract: test all eight unit steps modulo sign on the length-32 equal-third-order pair (plus sparse catalogue and equivalence controls), for exact tau_d and possible opposite rankings. Separate target a, residue r, full shift, adaptive and unrestricted costs. 996 preregistered requests; separate host sweep."
+    "title": "Strict unit-step cover-cost reversal on equal-third-order cyclic patterns",
+    "note": "Actual finite exhaustive cover profile: d=1,3,5,7,9,11,13,15; A=4,2,4,3,4,3,4,2; B=5,3,4,3,4,3,3,3. Opposite strict rankings at d=3 and d=13. Separate exact residue-only inflation theorem still to be proved; no Lean claim."
   },
   "intake": [
     {
@@ -30,11 +30,11 @@
   "lots": {
     "canonicalGlyphs": 47,
     "targetEvaluators": 12,
-    "actualEvaluators": 0,
-    "stage": "02:00 — 12 lanes preregistered; no execution yet",
-    "note": "996 preregistered requests, 12 intentional refusals, 19 cases; canonical byte-identical R1 restored. New-day actual replies: 0. Separate host baseline and 48-pair bounded sweep pending.",
+    "actualEvaluators": 12,
+    "stage": "04:00 — genuine frozen R1 Node execution complete",
+    "note": "996 requests/replies; 984 accepted oracle matches; 12 deliberate FOLD budget refusals; zero mismatches. 12 distinct processes. No native Lean replay available. Separate host exact cover sweep not LOTS.",
     "policyVersion": "2026-12-30-r1",
-    "change": "Previous 2026-12-30-r1 research-selection policy retained; six prior validated controls and 254 unexecuted templates. No current-day policy or glyph change."
+    "change": "Previous 2026-12-30-r1 selection policy retained; no glyph or policy change. New evidence informs next theorem phase."
   },
   "papers": [
     {
@@ -138,7 +138,13 @@
       "phase": "02:00 — Research encounter",
       "summary": "Selected unit-step translate-cover profiles and target-specific cyclic block inflation, with strict ranking reversal as a falsifiable question. Preregistered 12 distinct evaluator lanes, 996 requests (12 intentional refusals), 19 cases, and a separate bounded host sweep of 48 prior candidate pairs. Starting length-16 pair matches Erickson–Jones Type F; seven frozen evaluator files match original and prior archives. No new LOTS executions, profile results, Lean claims, or glyph changes.",
       "evidence": "checkpoints/2026-12-31/02-encounter.md"
+    },
+    {
+      "timestamp": "2026-12-31T04:07:14Z",
+      "phase": "04:00 — LOTS47 execution",
+      "summary": "12 distinct frozen R1 Node LOTS47 evaluator processes ran all 996 preregistered requests; 984 oracle matches, 12 intentional refusals, zero mismatches. Separate exact conventional baseline found strict unit-step cover-cost reversal on the published equal-third-order 32-cycle pair (d=3: 2 vs 3; d=13: 4 vs 3). All eight costs per member certified by finite enumeration; 6,052 independent unnormalized exclusions and witnesses passed. Bounded host sweep: 40/48 recorded candidate pairs reverse, all faithful/equal third-deck, no universal-frequency or priority claim. No native Lean replay, new formal proof, paper or glyph changes.",
+      "evidence": "checkpoints/2026-12-31/04-lots.md"
     }
   ],
-  "openQuestion": "Can the sign of tau_d(A)-tau_d(B) reverse between unit steps for equal-third-order faithful cyclic patterns? If so, can this give exact opposite residue-only costs under a common block inflation? Otherwise report bounded exhaustive profiles. Unbounded ratio still open."
+  "openQuestion": "Prove exact residue-only fixed-observation cost L*tau_d and equal higher-order laws under common reindexing/inflation, test boundary and arbitrary-L assumptions, and decide novelty scope. Original unbounded ratio remains open."
 }
