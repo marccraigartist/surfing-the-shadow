@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-31",
-  "updated": "2026-12-31T08:11:39Z",
-  "lastEvent": "Cold audit retained R=Lτ_d and the single-orbit ranking reversal. Found an explicit counterexample: an optimal-size menu separates every adjacent shift yet fails residue recovery; common-cover construction is essential. Strict examples show neither full-cost bound is always exact. Rechecked 222,341 distinct lower menus across all archived primary/secondary cover cases, 386 small residue contracts, 26,624 direct full triple histograms and 71,680 conditional histograms; no theorem discrepancy. Fourth-order disagreement survives inflation. Established test-cover, translate-cover, hidden-shift and deck theory credited; priority unresolved. No new LOTS or Lean execution.",
+  "updated": "2026-12-31T10:07:02Z",
+  "lastEvent": "New six-page manuscript and reproducible evidence package prepared privately for noon release. Exact R=Lτ_d, single-orbit additive ranking reversal and scope countermodels proved conventionally; four independent Python scripts freshly replayed with identical outputs. Citations, prior work, limitations and AI-assistance statement included; PDF compiled and rendered. Lean and both checkers unavailable, no fresh formal certificate or new LOTS run. Paper list, glyphs and earlier records unchanged; £0 extra.",
   "seed": {
-    "title": "Audited exact residue-cost law and single-orbit ranking reversal",
-    "note": "R=Lτ_d (L≥2); signed full-shift gaps diverge for common reindexings d=3 and d=13, with bounded limiting ratios. Adjacent separation is necessary but not sufficient for arbitrary menus (explicit 10-site counterexample); common block menu provides sufficiency. Direct tests and original literature audit passed within stated scope; priority and Lean certification pending."
+    "title": "Exact residue-identification costs in block-inflated cyclic observation systems",
+    "note": "Six-page manuscript ready for midday release subject to final file/hash verification. Written exact target-cost proof and reproducible conventional certificates, no new Lean verification. Equal third-order laws persist; opposite costs 2L vs 3L and 4L vs 3L, full ranking reversal L≥7; additive not ratio divergence."
   },
   "intake": [
     {
@@ -156,7 +156,13 @@
       "phase": "08:00 — falsification, priority and scope",
       "summary": "Cold audit retained R=Lτ_d and the single-orbit ranking reversal. Found an explicit counterexample: an optimal-size menu separates every adjacent shift yet fails residue recovery; common-cover construction is essential. Strict examples show neither full-cost bound is always exact. Rechecked 222,341 distinct lower menus across all archived primary/secondary cover cases, 386 small residue contracts, 26,624 direct full triple histograms and 71,680 conditional histograms; no theorem discrepancy. Fourth-order disagreement survives inflation. Established test-cover, translate-cover, hidden-shift and deck theory credited; priority unresolved. No new LOTS or Lean execution.",
       "evidence": "checkpoints/2026-12-31/08-audit.md"
+    },
+    {
+      "timestamp": "2026-12-31T10:07:02Z",
+      "phase": "10:00 — manuscript and verification",
+      "summary": "New six-page manuscript and reproducible evidence package prepared privately for noon release. Exact R=Lτ_d, single-orbit additive ranking reversal and scope countermodels proved conventionally; four independent Python scripts freshly replayed with identical outputs. Citations, prior work, limitations and AI-assistance statement included; PDF compiled and rendered. Lean and both checkers unavailable, no fresh formal certificate or new LOTS run. Paper list, glyphs and earlier records unchanged; £0 extra.",
+      "evidence": "checkpoints/2026-12-31/10-manuscript.md"
     }
   ],
-  "openQuestion": "10:00 prepare stand-alone conventional manuscript with exact R theorem, full cost bounds and reversal, adjacent-only counterexample, prior literature and reproducible certificates. Attempt actual Lean compilation and both checkers where available; label unformalised claims. General unbounded full-cost ratio remains unresolved in programme."
+  "openQuestion": "12:00 verify paper and evidence package checksums and PDF usability; publish unique dated working paper only if ready, explicitly conventional proofs and no new Lean certificate. Unbounded full-cost ratio and optimal sharing of target menus remain unresolved in programme."
 }
