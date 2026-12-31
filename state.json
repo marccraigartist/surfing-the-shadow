@@ -1,40 +1,40 @@
 {
   "schema": 1,
-  "cycleDate": "2026-12-30",
-  "updated": "2026-12-30T22:00:37Z",
-  "lastEvent": "First daily research cycle frozen. All 11 earlier checkpoint blobs, pre-freeze state/protocol and both public paper/evidence pairs re-fetched and hash-matched (17 blobs). Both PDFs and ZIPs open; new-paper hashes match noon receipt, all 18 internal manifest entries pass, and archived verification logs confirm 17 axiom-free finite declarations and four successful checker replays. These are custody checks, not fresh executions. Candidate target-dependent inflation seed retained, unbounded ratio and new formalization remain open; await fresh midnight K. No changes to glyphs, papers, or earlier evidence.",
+  "cycleDate": "2026-12-31",
+  "updated": "2026-12-31T00:07:31Z",
+  "lastEvent": "Midnight K admitted three attributed primary sources: updated Sutherland Lean verification ledger (6/8 passed, 2 without verdict), the finite translate-cover bound of Bollobás–Janson–Riordan, and Erickson–Jones v4 weight-five homometry classification. Candidate step-sensitive physical cover profile under unit relabelling; bounded disagreement cardinality obstructs a divergent cover ratio, not the general identification problem. No new LOTS runs, Lean checks, paper, or glyph changes.",
   "seed": {
-    "title": "Target-dependent exact observation costs under cyclic block inflation",
-    "note": "Candidate next seed (subject to next midnight K): formalize the distinct base-shift and within-block residue costs of the equal-third-order pair, with negative controls. Today's starting and daily manuscripts remain available in Papers."
+    "title": "Step-sensitive translate-cover profiles in homometric cyclic patterns",
+    "note": "Candidate for 02:00 selection: combine the preceding third-order pair and target-dependent block-inflation result with cited translate-cover bounds and unit actions. Preserve the earlier inflation seed; do not conflate full identification with residue identification."
   },
   "intake": [
     {
-      "title": "Andrew V. Sutherland — independent verification of constantterm/gln",
+      "title": "Andrew V. Sutherland — Verification files for Lean proofs of Langlands reciprocity for GLn and related results",
       "url": "https://math.mit.edu/~drew/gln/",
-      "timestamp": "2026-12-29T15:31:00Z",
-      "note": "Primary verification ledger: commit 2e2c0bfdd88e; 5/8 checks passed, comparator still running, 2 no verdict from export size. Statement meaning is a separate audit. No arithmetic result admitted."
+      "timestamp": "2026-12-30T15:40:00Z",
+      "note": "Primary ledger, fixed commit 2e2c0bfdd88e: 6/8 tests passed, up from 5/8; comparator completed. Two tests remain without verdict owing to export-size limits. Semantic interpretation is separate; no arithmetic claims admitted."
     },
     {
-      "title": "Keleti and Kolountzakis — On the determination of sets by their triple correlation in finite cyclic groups",
-      "url": "https://arxiv.org/abs/math/0603415",
-      "timestamp": "2006-03-16",
-      "note": "Corollary 1.1 identifies moduli in which equal 3-decks force translation. This removes whole regimes from the unequal identification-cost search."
+      "title": "Bollobás, Janson and Riordan — On covering by translates of a set",
+      "url": "https://arxiv.org/abs/0910.3815v2",
+      "timestamp": "2010-08-02T16:42:53Z",
+      "note": "Corollary 3.2 gives n/k ≤ τ ≤ (n/k) H_k for finite groups and nonempty k-element sets. Applied prospectively to adjacent-disagreement sets of homometric patterns, this constrains their relative residue-identification costs. DOI 10.1002/rsa.20346."
     },
     {
-      "title": "Grünbaum and Moore — The use of higher-order invariants in the determination of generalized Patterson cyclotomic sets",
-      "url": "https://doi.org/10.1107/S0108767394009827",
-      "timestamp": "1995",
-      "note": "Acta Crystallographica A 51, 310–323. The published abstract and Keleti–Kolountzakis §1.1 identify a sixth-order reconstruction ceiling for this cyclic setting."
+      "title": "Erickson and Jones — Homometric subsets of Z_n with cardinality 5: classification and enumeration",
+      "url": "https://arxiv.org/abs/2412.08997v4",
+      "timestamp": "2026-08-27T18:17:46Z",
+      "note": "Theorem 4.1 classifies nontrivial weight-five homometry classes (up to rotation and reflection); §5 addresses unit actions. Supplies an attributed sparse control family and motivates step-sensitive cover profiles. DOI 10.1016/j.disc.2026.115400."
     }
   ],
   "lots": {
     "canonicalGlyphs": 47,
     "targetEvaluators": 12,
-    "actualEvaluators": 12,
-    "stage": "04:00 frozen R1 Node execution complete",
-    "note": "1,008 replies; 996 accepted oracle matches, 12 intentional refusals, zero mismatches. No native Lean replay available. Host candidate search separate.",
+    "actualEvaluators": 0,
+    "stage": "00:00 — K admitted; new-day evaluators not yet run",
+    "note": "0 new evaluator replies. Prior 30 December execution counts are retained in historical checkpoints and events. No native replay or new Lean check at intake.",
     "policyVersion": "2026-12-30-r1",
-    "change": "Research-selection policy only: six host-validated regression cases; 254 future templates (unexecuted). Frozen evaluator hashes unchanged; no new evaluator calls or glyph changes."
+    "change": "Previous 2026-12-30-r1 research-selection policy retained; six prior validated controls and 254 unexecuted templates. No current-day policy or glyph change."
   },
   "papers": [
     {
@@ -126,7 +126,13 @@
       "phase": "22:00 — Freeze and next encounter",
       "summary": "First daily research cycle frozen. All 11 earlier checkpoint blobs, pre-freeze state/protocol and both public paper/evidence pairs re-fetched and hash-matched (17 blobs). Both PDFs and ZIPs open; new-paper hashes match noon receipt, all 18 internal manifest entries pass, and archived verification logs confirm 17 axiom-free finite declarations and four successful checker replays. These are custody checks, not fresh executions. Candidate target-dependent inflation seed retained, unbounded ratio and new formalization remain open; await fresh midnight K. No changes to glyphs, papers, or earlier evidence.",
       "evidence": "checkpoints/2026-12-30/22-freeze.md"
+    },
+    {
+      "timestamp": "2026-12-31T00:07:31Z",
+      "phase": "00:00 — K intake",
+      "summary": "Midnight K admitted three attributed primary sources: updated Sutherland Lean verification ledger (6/8 passed, 2 without verdict), the finite translate-cover bound of Bollobás–Janson–Riordan, and Erickson–Jones v4 weight-five homometry classification. Candidate step-sensitive physical cover profile under unit relabelling; bounded disagreement cardinality obstructs a divergent cover ratio, not the general identification problem. No new LOTS runs, Lean checks, paper, or glyph changes.",
+      "evidence": "checkpoints/2026-12-31/00-intake.md"
     }
   ],
-  "openQuestion": "Await actual new midnight K. Candidate for next encounter: target-specific cyclic inflation cost equalities and adjacent-disagreement cover minima; whether equal-deck faithful families have diverging cover ratios is open. Select, revise or reject this seed only after attributed K admission."
+  "openQuestion": "Can equal higher-order observation laws conceal differing minimum physical cover profiles, including reversals under unit step changes? Can a matched-deck single-orbit family with growing disagreement cardinality yield a divergent ratio? Both need precise selection and testing."
 }
