@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-31",
-  "updated": "2026-12-31T14:00:38Z",
-  "lastEvent": "Adopted research-selection policy 2026-12-31-r1, retaining prior policy: test local necessary adjacent coverage separately from global cross-target separation, and require explicit witnesses/countermodels and target-specific cost. Conventional regression enumerated 37,440 menus over 60 base words; 800 local-pass/global-fail cases, 20 base patterns with optimal-size false positives, 52 common-cover witnesses passed, all partition-vs-pair checks agreed. Seven frozen evaluator file hashes unchanged; no new LOTS calls, Lean, glyph changes, paper or K intake. £0 extra.",
+  "updated": "2026-12-31T16:03:05Z",
+  "lastEvent": "Extracted a stronger exact shared-menu candidate: for a faithful binary base word, cycling p minimum adjacent covers whose union separates all base shifts yields full identification F_L=R_L=Lτ for L≥max(2,3p−2); duplicating a cover lane extends any lower-bound full witness indefinitely. For the published pair, exact costs 2L vs 3L at d=3 for L≥6, and 4L vs 3L at d=13 for L≥3. Conventional written proof; 416 small and 24 published above-bound constructions passed, 1,440 insertion checks; below-bound failures preserved. No fresh Lean or LOTS execution, priority unresolved, ratio remains bounded. £0 extra.",
   "seed": {
-    "title": "Released: exact residue-identification costs in block-inflated cyclic observation systems",
-    "note": "Today's paper and replication evidence are committed and byte-verified. R=L τ_d; rank reversal 2L vs 3L and 4L vs 3L, full strict reversal for L≥7. Additive gaps diverge; ratios finite. The necessary adjacent-cover condition is insufficient for arbitrary menus; the common-cover construction succeeds."
+    "title": "Candidate exact shared-menu law: full identity at residue cost",
+    "note": "Periodically alternate minimum adjacent covers with jointly separating union; threshold L≥max(2,3p−2). Direct finite witnesses plus duplication sharpen the published pair's exact full costs. Conventional proof candidate, not fresh Lean verification; no change to released paper."
   },
   "intake": [
     {
@@ -182,7 +182,13 @@
       "phase": "14:00 — LOTS47 research feedback",
       "summary": "Adopted research-selection policy 2026-12-31-r1, retaining prior policy: test local necessary adjacent coverage separately from global cross-target separation, and require explicit witnesses/countermodels and target-specific cost. Conventional regression enumerated 37,440 menus over 60 base words; 800 local-pass/global-fail cases, 20 base patterns with optimal-size false positives, 52 common-cover witnesses passed, all partition-vs-pair checks agreed. Seven frozen evaluator file hashes unchanged; no new LOTS calls, Lean, glyph changes, paper or K intake. £0 extra.",
       "evidence": "checkpoints/2026-12-31/14-feedback.md"
+    },
+    {
+      "timestamp": "2026-12-31T16:03:05Z",
+      "phase": "16:00 — Extract next shadow",
+      "summary": "Extracted a stronger exact shared-menu candidate: for a faithful binary base word, cycling p minimum adjacent covers whose union separates all base shifts yields full identification F_L=R_L=Lτ for L≥max(2,3p−2); duplicating a cover lane extends any lower-bound full witness indefinitely. For the published pair, exact costs 2L vs 3L at d=3 for L≥6, and 4L vs 3L at d=13 for L≥3. Conventional written proof; 416 small and 24 published above-bound constructions passed, 1,440 insertion checks; below-bound failures preserved. No fresh Lean or LOTS execution, priority unresolved, ratio remains bounded. £0 extra.",
+      "evidence": "checkpoints/2026-12-31/16-shadow.md"
     }
   ],
-  "openQuestion": "16:00 shadow: can a sharp bound or characterization of optimal shared physical query menus distinguish base, residue, and full recovery even when local obligations agree? Unbounded full-cost ratio in one cyclic orbit remains open; retain negative controls."
+  "openQuestion": "18:00 transfer: identify the precise information, graph/test-cover and reversible/collective-action contracts in the White Rooms that support a shared-menu construction. Test whether local cover plus global union suffices outside the cyclic ordered-threshold model, and preserve counterexamples. Least inflation threshold and unbounded single-orbit ratio remain open."
 }
