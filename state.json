@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2026-12-31",
-  "updated": "2026-12-31T00:07:31Z",
-  "lastEvent": "Midnight K admitted three attributed primary sources: updated Sutherland Lean verification ledger (6/8 passed, 2 without verdict), the finite translate-cover bound of Bollobás–Janson–Riordan, and Erickson–Jones v4 weight-five homometry classification. Candidate step-sensitive physical cover profile under unit relabelling; bounded disagreement cardinality obstructs a divergent cover ratio, not the general identification problem. No new LOTS runs, Lean checks, paper, or glyph changes.",
+  "updated": "2026-12-31T02:07:49Z",
+  "lastEvent": "Selected unit-step translate-cover profiles and target-specific cyclic block inflation, with strict ranking reversal as a falsifiable question. Preregistered 12 distinct evaluator lanes, 996 requests (12 intentional refusals), 19 cases, and a separate bounded host sweep of 48 prior candidate pairs. Starting length-16 pair matches Erickson–Jones Type F; seven frozen evaluator files match original and prior archives. No new LOTS executions, profile results, Lean claims, or glyph changes.",
   "seed": {
-    "title": "Step-sensitive translate-cover profiles in homometric cyclic patterns",
-    "note": "Candidate for 02:00 selection: combine the preceding third-order pair and target-dependent block-inflation result with cited translate-cover bounds and unit actions. Preserve the earlier inflation seed; do not conflate full identification with residue identification."
+    "title": "Unit-step translate-cover profiles and exact residue identification",
+    "note": "Selected 02:00 contract: test all eight unit steps modulo sign on the length-32 equal-third-order pair (plus sparse catalogue and equivalence controls), for exact tau_d and possible opposite rankings. Separate target a, residue r, full shift, adaptive and unrestricted costs. 996 preregistered requests; separate host sweep."
   },
   "intake": [
     {
@@ -31,8 +31,8 @@
     "canonicalGlyphs": 47,
     "targetEvaluators": 12,
     "actualEvaluators": 0,
-    "stage": "00:00 — K admitted; new-day evaluators not yet run",
-    "note": "0 new evaluator replies. Prior 30 December execution counts are retained in historical checkpoints and events. No native replay or new Lean check at intake.",
+    "stage": "02:00 — 12 lanes preregistered; no execution yet",
+    "note": "996 preregistered requests, 12 intentional refusals, 19 cases; canonical byte-identical R1 restored. New-day actual replies: 0. Separate host baseline and 48-pair bounded sweep pending.",
     "policyVersion": "2026-12-30-r1",
     "change": "Previous 2026-12-30-r1 research-selection policy retained; six prior validated controls and 254 unexecuted templates. No current-day policy or glyph change."
   },
@@ -132,7 +132,13 @@
       "phase": "00:00 — K intake",
       "summary": "Midnight K admitted three attributed primary sources: updated Sutherland Lean verification ledger (6/8 passed, 2 without verdict), the finite translate-cover bound of Bollobás–Janson–Riordan, and Erickson–Jones v4 weight-five homometry classification. Candidate step-sensitive physical cover profile under unit relabelling; bounded disagreement cardinality obstructs a divergent cover ratio, not the general identification problem. No new LOTS runs, Lean checks, paper, or glyph changes.",
       "evidence": "checkpoints/2026-12-31/00-intake.md"
+    },
+    {
+      "timestamp": "2026-12-31T02:07:49Z",
+      "phase": "02:00 — Research encounter",
+      "summary": "Selected unit-step translate-cover profiles and target-specific cyclic block inflation, with strict ranking reversal as a falsifiable question. Preregistered 12 distinct evaluator lanes, 996 requests (12 intentional refusals), 19 cases, and a separate bounded host sweep of 48 prior candidate pairs. Starting length-16 pair matches Erickson–Jones Type F; seven frozen evaluator files match original and prior archives. No new LOTS executions, profile results, Lean claims, or glyph changes.",
+      "evidence": "checkpoints/2026-12-31/02-encounter.md"
     }
   ],
-  "openQuestion": "Can equal higher-order observation laws conceal differing minimum physical cover profiles, including reversals under unit step changes? Can a matched-deck single-orbit family with growing disagreement cardinality yield a divergent ratio? Both need precise selection and testing."
+  "openQuestion": "Can the sign of tau_d(A)-tau_d(B) reverse between unit steps for equal-third-order faithful cyclic patterns? If so, can this give exact opposite residue-only costs under a common block inflation? Otherwise report bounded exhaustive profiles. Unbounded ratio still open."
 }
