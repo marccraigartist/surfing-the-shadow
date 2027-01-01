@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-01",
-  "updated": "2027-01-01T10:06:47+00:00",
-  "lastEvent": "Seven-page A4 manuscript with attributed prior art, ordinary proofs, scope counterexample and finite replication prepared. All 7,809 case rows reproduced; PDF and evidence ZIP validated. Native Lean/checkers unavailable; no new formal or LOTS claims. Release files held for noon.",
+  "updated": "2027-01-01T12:04:44Z",
+  "lastEvent": "New 1 January seven-page working paper and replication ZIP released. Exact conditional excess law, four-state counterexample and finite optimal-witness bound, with reproducible 7,809 finite cases and 532,105 direct schedules. Both GitHub and public Pages files verified byte-for-byte; no fresh Lean certificate or peer review.",
   "seed": {
     "title": "First-observation obstructions and finite optimal witnesses in ordered threshold identification",
-    "note": "Manuscript and replication package prepared; conditional excess formula, four-state obstruction, finite optimal-witness bound and unbounded length at zero excess. Ordinary proofs only; release decision noon."
+    "note": "Released with ordinary proofs and conventional finite replication; next shadow: characterize eventual excess without joint separation by minimum covers."
   },
   "intake": [
     {
@@ -60,6 +60,14 @@
       "summary": "An exact target-cost law R=Lτ_d links fixed residue recovery to translate covers, preserving equal third-order laws and reversing cost rankings with unbounded additive gaps in single cyclic orbits. Full-cost bounds and counterexamples delimit the model. Conventional proofs with reproducible finite checks; no fresh Lean certificate.",
       "pdf": "papers/2026-12-31-block-inflation.pdf",
       "proof": "papers/2026-12-31-block-inflation-evidence.zip"
+    },
+    {
+      "date": "2027-01-01",
+      "status": "Working paper · conventional proofs and finite enumeration (not Lean-certified)",
+      "title": "First-observation obstructions and finite optimal witnesses in ordered threshold identification",
+      "summary": "For a fixed one-transition observation model, the eventual excess is exactly ρ−τ when minimum covers jointly separate. A four-state example gives strict inequality without the condition; shortest optimal witnesses have a finite bound, while zero excess permits unbounded length across a family. Ordinary proofs and 7,809 finite instances; no Lean certificate or priority claim.",
+      "pdf": "papers/2027-01-01-ordered-threshold.pdf",
+      "proof": "papers/2027-01-01-ordered-threshold-evidence.zip"
     }
   ],
   "events": [
@@ -242,7 +250,13 @@
       "phase": "10:00 — manuscript and verification",
       "summary": "Seven-page A4 manuscript with attributed prior art, ordinary proofs, scope counterexample and finite replication prepared. All 7,809 case rows reproduced; PDF and evidence ZIP validated. Native Lean/checkers unavailable; no new formal or LOTS claims. Release files held for noon.",
       "evidence": "checkpoints/2027-01-01/10-manuscript.md"
+    },
+    {
+      "timestamp": "2027-01-01T12:04:44Z",
+      "phase": "12:00 — paper release",
+      "summary": "New 1 January seven-page working paper and replication ZIP released. Exact conditional excess law, four-state counterexample and finite optimal-witness bound, with reproducible 7,809 finite cases and 532,105 direct schedules. Both GitHub and public Pages files verified byte-for-byte; no fresh Lean certificate or peer review.",
+      "evidence": "checkpoints/2027-01-01/12-release.md"
     }
   ],
-  "openQuestion": "Can eventual optimal excess be characterized more sharply when minimum covers do not jointly separate? At 12:00 verify and release the prepared manuscript and evidence, or record the delivery limitation."
+  "openQuestion": "Can eventual optimal excess be characterized more sharply when minimum transition covers do not jointly separate? At 14:00 assess pending WINDOW oracle ordering feedback without changing glyph semantics."
 }
