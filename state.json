@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-01",
-  "updated": "2027-01-01T04:01:10Z",
-  "lastEvent": "12 actual frozen Node evaluator processes returned 3,520 replies: 3,460 literal matches, 12 deliberate refusals, 48 WINDOW oracle-order mismatches (all partitions independently confirmed; original receipts preserved). All 102 separate exact raw/closed searches agreed; 42,922 direct menu words and 48 deletion controls, plus 84 supplemental words. Four-state examples attain optimal excess only at L=4. No fresh Lean/native replay or theorem claim.",
+  "updated": "2027-01-01T06:06:49Z",
+  "lastEvent": "Ordinary proof checkpoint: exact monotone collision recurrence bounds shortest optimal length by max(2,1+4p); exact excess e*=ρ−τ when minimum covers jointly separate W; six-state fibre obstruction e*=1 despite joint separation; reversible zero-excess family has unbounded shortest optimal length. 7,809 conventional raw catalogue/map controls agreed, 3,675 constructive witnesses directly checked. No new LOTS execution, Lean or novelty claim.",
   "seed": {
-    "title": "The shortest encounter that remembers everything",
-    "note": "Finite encounter: exact raw and upward-closed collision-state automata agreed on optimal excess and shortest witness in all 102 controls; all 48 WINDOW partitions equal after an oracle-order audit. Candidate quadratic witness bound remains a proof problem."
+    "title": "The first encounter cannot be forgotten",
+    "note": "Ordinary proofs isolate the cost of preserving distinctions before successors merge: when minimum covers jointly separate, eventual excess is exactly first-lane fibre separation cost minus the mandatory transition-cover cost. Quadratic witness bound and reversible unbounded-length family."
   },
   "intake": [
     {
@@ -224,7 +224,13 @@
       "phase": "04:00 — LOTS47 execution",
       "summary": "12 actual frozen Node evaluator processes returned 3,520 replies: 3,460 literal matches, 12 deliberate refusals, 48 WINDOW oracle-order mismatches (all partitions independently confirmed; original receipts preserved). All 102 separate exact raw/closed searches agreed; 42,922 direct menu words and 48 deletion controls, plus 84 supplemental words. Four-state examples attain optimal excess only at L=4. No fresh Lean/native replay or theorem claim.",
       "evidence": "checkpoints/2027-01-01/04-lots.md"
+    },
+    {
+      "timestamp": "2027-01-01T06:06:49Z",
+      "phase": "06:00 — theorem construction",
+      "summary": "Ordinary proof checkpoint: exact monotone collision recurrence bounds shortest optimal length by max(2,1+4p); exact excess e*=ρ−τ when minimum covers jointly separate W; six-state fibre obstruction e*=1 despite joint separation; reversible zero-excess family has unbounded shortest optimal length. 7,809 conventional raw catalogue/map controls agreed, 3,675 constructive witnesses directly checked. No new LOTS execution, Lean or novelty claim.",
+      "evidence": "checkpoints/2027-01-01/06-theorem.md"
     }
   ],
-  "openQuestion": "Prove or falsify the monotone upward-closure recurrence and the proposed quadratic length ceiling under the exact ordered threshold contract; sharpen the bound and explain the four-state L*=4 examples. Check literature and do not conflate witness length with search complexity or the original homometric ratio."
+  "openQuestion": "Falsify the written proofs and check priority, particularly the fibre obstruction and three-block argument. Can exact excess be characterized when minimum covers do not jointly separate, and can length be sharpened for a single cyclic orbit? No new Lean claim."
 }
