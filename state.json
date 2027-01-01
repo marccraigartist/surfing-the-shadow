@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-01",
-  "updated": "2027-01-01T02:04:09Z",
-  "lastEvent": "Selected the minimum-length optimal ordered-identification problem. Candidate upward-closure recurrence suggests a quadratic witness bound; not yet proved. Preregistered 12 frozen R1 inputs, 48 fixed schedules, 3,520 exact requests including 12 intentional refusals, and 90 deterministic host holdouts. Seven evaluator file hashes matched; no new LOTS or Lean execution.",
+  "updated": "2027-01-01T04:01:10Z",
+  "lastEvent": "12 actual frozen Node evaluator processes returned 3,520 replies: 3,460 literal matches, 12 deliberate refusals, 48 WINDOW oracle-order mismatches (all partitions independently confirmed; original receipts preserved). All 102 separate exact raw/closed searches agreed; 42,922 direct menu words and 48 deletion controls, plus 84 supplemental words. Four-state examples attain optimal excess only at L=4. No fresh Lean/native replay or theorem claim.",
   "seed": {
     "title": "The shortest encounter that remembers everything",
-    "note": "Selected problem: the least lane length attaining minimum eventual excess in a fixed ordered single-threshold finite map. Candidate upward-closure collision-state recurrence gives a quadratic witness bound; preregistered for falsification, not yet a theorem."
+    "note": "Finite encounter: exact raw and upward-closed collision-state automata agreed on optimal excess and shortest witness in all 102 controls; all 48 WINDOW partitions equal after an oracle-order audit. Candidate quadratic witness bound remains a proof problem."
   },
   "intake": [
     {
@@ -30,9 +30,9 @@
   "lots": {
     "canonicalGlyphs": 47,
     "targetEvaluators": 12,
-    "actualEvaluators": 0,
-    "stage": "02:00 — preregistration complete; execution pending",
-    "note": "12 planned frozen processes, 48 fixed schedules, 3,520 preregistered requests including 12 deliberate refusals; 90 separate host holdouts. Frozen files checked, 0 actual new processes.",
+    "actualEvaluators": 12,
+    "stage": "04:00 — actual frozen R1 Node execution complete",
+    "note": "3,520 requests/replies; 3,460 literal oracle matches, 12 deliberate FOLD refusals, 48 WINDOW literal oracle-order mismatches (all membership-equivalent and independently audited). 12 distinct processes, no native Lean replay. Separate host exact control results not LOTS.",
     "policyVersion": "2026-12-31-r1",
     "change": "Preserve 2026-12-31-r1 policy and 47 canonical meanings; no policy change at intake."
   },
@@ -218,7 +218,13 @@
       "phase": "02:00 — Research encounter",
       "summary": "Selected the minimum-length optimal ordered-identification problem. Candidate upward-closure recurrence suggests a quadratic witness bound; not yet proved. Preregistered 12 frozen R1 inputs, 48 fixed schedules, 3,520 exact requests including 12 intentional refusals, and 90 deterministic host holdouts. Seven evaluator file hashes matched; no new LOTS or Lean execution.",
       "evidence": "checkpoints/2027-01-01/02-encounter.md"
+    },
+    {
+      "timestamp": "2027-01-01T04:01:10Z",
+      "phase": "04:00 — LOTS47 execution",
+      "summary": "12 actual frozen Node evaluator processes returned 3,520 replies: 3,460 literal matches, 12 deliberate refusals, 48 WINDOW oracle-order mismatches (all partitions independently confirmed; original receipts preserved). All 102 separate exact raw/closed searches agreed; 42,922 direct menu words and 48 deletion controls, plus 84 supplemental words. Four-state examples attain optimal excess only at L=4. No fresh Lean/native replay or theorem claim.",
+      "evidence": "checkpoints/2027-01-01/04-lots.md"
     }
   ],
-  "openQuestion": "Does U_next=up(U∩M) faithfully preserve future collision possibility, and can deleting no-change lanes give L*≤max(2,1+4 binom(n,2))? Test raw vs closed exact costs, shortest witnesses, sharpness and counterexamples; single-orbit homometric ratio remains open."
+  "openQuestion": "Prove or falsify the monotone upward-closure recurrence and the proposed quadratic length ceiling under the exact ordered threshold contract; sharpen the bound and explain the four-state L*=4 examples. Check literature and do not conflate witness length with search complexity or the original homometric ratio."
 }
