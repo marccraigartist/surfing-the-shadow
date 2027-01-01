@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-01",
-  "updated": "2027-01-01T06:06:49Z",
-  "lastEvent": "Ordinary proof checkpoint: exact monotone collision recurrence bounds shortest optimal length by max(2,1+4p); exact excess e*=ρ−τ when minimum covers jointly separate W; six-state fibre obstruction e*=1 despite joint separation; reversible zero-excess family has unbounded shortest optimal length. 7,809 conventional raw catalogue/map controls agreed, 3,675 constructive witnesses directly checked. No new LOTS execution, Lean or novelty claim.",
+  "updated": "2027-01-01T08:09:24Z",
+  "lastEvent": "Falsification: three 06 ordinary proofs survived; mandatory per-lane coverage follows from identification. Four-state counterexample disproves removing joint-separation condition (rho−tau=0, e*=1). Exact weighted audit of 7,809 contracts, 532,105 direct words, 102 prior searches rechecked. Direct classical precedents for merging and monotone subset deletion identified; no priority or new Lean/LOTS claim.",
   "seed": {
     "title": "The first encounter cannot be forgotten",
-    "note": "Ordinary proofs isolate the cost of preserving distinctions before successors merge: when minimum covers jointly separate, eventual excess is exactly first-lane fibre separation cost minus the mandatory transition-cover cost. Quadratic witness bound and reversible unbounded-length family."
+    "note": "Conditional exact excess and shortest witness bounds survived falsification. Mandatory lane cover follows from injectivity. Explicit strict failure without joint separation and direct automata/cut-cover precedents narrow the contribution."
   },
   "intake": [
     {
@@ -230,7 +230,13 @@
       "phase": "06:00 — theorem construction",
       "summary": "Ordinary proof checkpoint: exact monotone collision recurrence bounds shortest optimal length by max(2,1+4p); exact excess e*=ρ−τ when minimum covers jointly separate W; six-state fibre obstruction e*=1 despite joint separation; reversible zero-excess family has unbounded shortest optimal length. 7,809 conventional raw catalogue/map controls agreed, 3,675 constructive witnesses directly checked. No new LOTS execution, Lean or novelty claim.",
       "evidence": "checkpoints/2027-01-01/06-theorem.md"
+    },
+    {
+      "timestamp": "2027-01-01T08:09:24Z",
+      "phase": "08:00 — falsification and priority",
+      "summary": "Falsification: three 06 ordinary proofs survived; mandatory per-lane coverage follows from identification. Four-state counterexample disproves removing joint-separation condition (rho−tau=0, e*=1). Exact weighted audit of 7,809 contracts, 532,105 direct words, 102 prior searches rechecked. Direct classical precedents for merging and monotone subset deletion identified; no priority or new Lean/LOTS claim.",
+      "evidence": "checkpoints/2027-01-01/08-falsification.md"
     }
   ],
-  "openQuestion": "Falsify the written proofs and check priority, particularly the fibre obstruction and three-block argument. Can exact excess be characterized when minimum covers do not jointly separate, and can length be sharpened for a single cyclic orbit? No new Lean claim."
+  "openQuestion": "Prepare rigorous stand-alone manuscript with mandatory-cover argument, conditional formula, strict scope counterexample, full attributed prior art and reproducible controls; label any unformalised claims. Can the formula be extended using paid lanes when minimum covers do not jointly separate?"
 }
