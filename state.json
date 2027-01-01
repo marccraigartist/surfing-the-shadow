@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-01",
-  "updated": "2027-01-01T16:05:27Z",
-  "lastEvent": "Paid-stage placement shadow: virtual minimum-cover saturation matched exact excess on 8,409 finite contracts, with direct witnesses. A ten-state involution refutes both static sufficiency and all-excess-first: static relaxation 2, actual excess 3, first-only 4. Two 40-history schedules verified; 372 raw budget≤2 states exhausted. Bounded conventional result, no new LOTS/Lean or priority claim.",
+  "updated": "2027-01-01T18:06:47Z",
+  "lastEvent": "Symmetry transfer: for faithful full cyclic translate catalogues and a commuting translation, all tests lie in the union of minimum covers; hence eventual excess e*=beta=alpha=0. Ordinary proof using today's conditional theorem; 436 small contracts, 4 published seeds, and 20 invariant-register controls verified. Restricted four-state catalogue gives exact e*=1. Strict placement gaps cannot transfer to full translates; no fresh LOTS/Lean or priority claim.",
   "seed": {
-    "title": "The price of placing an encounter",
-    "note": "Paid-stage skeleton with minimum-cover saturation; ten-state strict finite separation β=2, e*=3, α=4. No single-orbit or unbounded result."
+    "title": "Symmetry removes eventual excess",
+    "note": "Full translate catalogue: eventual e*=beta=alpha=0. Removing one allowed coordinate from a faithful 4-state ring produces e*=1; positive placement gaps in restricted translate catalogues remain open."
   },
   "intake": [
     {
@@ -268,7 +268,13 @@
       "phase": "16:00 — extract next shadow",
       "summary": "Paid-stage placement shadow: virtual minimum-cover saturation matched exact excess on 8,409 finite contracts, with direct witnesses. A ten-state involution refutes both static sufficiency and all-excess-first: static relaxation 2, actual excess 3, first-only 4. Two 40-history schedules verified; 372 raw budget≤2 states exhausted. Bounded conventional result, no new LOTS/Lean or priority claim.",
       "evidence": "checkpoints/2027-01-01/16-shadow.md"
+    },
+    {
+      "timestamp": "2027-01-01T18:06:47Z",
+      "phase": "18:00 — cross-model transfer",
+      "summary": "Symmetry transfer: for faithful full cyclic translate catalogues and a commuting translation, all tests lie in the union of minimum covers; hence eventual excess e*=beta=alpha=0. Ordinary proof using today's conditional theorem; 436 small contracts, 4 published seeds, and 20 invariant-register controls verified. Restricted four-state catalogue gives exact e*=1. Strict placement gaps cannot transfer to full translates; no fresh LOTS/Lean or priority claim.",
+      "evidence": "checkpoints/2027-01-01/18-transfer.md"
     }
   ],
-  "openQuestion": "18:00: Which matching White Room observation/repair contracts permit transfer of the minimum-cover saturation and paid-placement obstruction? Longer-term: characterize when β<e*<α, and whether either gap can grow in the single cyclic orbit translate-catalogue model."
+  "openQuestion": "20:00: prepare the next seed from restricted translate catalogues (or noncommuting transitions); distinguish positive excess from strict placement gaps β<e*<α. Full faithful cyclic translation catalogues are ruled out for eventual excess by symmetry; preserve the finite ten-state example and nontransfer conditions."
 }
