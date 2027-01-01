@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-01",
-  "updated": "2027-01-01T20:02:38Z",
-  "lastEvent": "Restricted cyclic placement: exact eight-state example beta=1 < e*=2 < alpha=3, with three-stage 24-history witness and direct compressed lower certificates. Deterministic sweep of 815 separating proper catalogue representatives, n=3–9: 161 positive excess, 6 strict static gaps, 21 strict first-only gaps, one both-strict; 36 raw-search matches. Full-catalogue negative result retained. No fresh LOTS/Lean or priority claim.",
+  "updated": "2027-01-01T22:01:15Z",
+  "lastEvent": "Daily freeze: 11 preceding dated checkpoints and January 1 paper/evidence blobs re-fetched; 331 inherited private manifest entries verified, including 129 full 04:00 entries. Retained exact eight-state placement gap, full-catalogue zero bound and finite negatives; immutable K ledger, 12 actual processes/3,520 replies and policy unchanged. Outside leads scouted, none admitted; no new LOTS, Lean, or paper.",
   "seed": {
     "title": "Strict ordering obstruction on a restricted eight-state ring",
     "note": "Word 00000101; T(u)=u+1; Q={0,1,3,4,6}; tau=2, unique minimum menu {0,4}. Static beta=1, exact e*=2, first-only alpha=3. Three stages distinguish 24 histories."
@@ -280,7 +280,13 @@
       "phase": "20:00 — prepare next seed",
       "summary": "Restricted cyclic placement: exact eight-state example beta=1 < e*=2 < alpha=3, with three-stage 24-history witness and direct compressed lower certificates. Deterministic sweep of 815 separating proper catalogue representatives, n=3–9: 161 positive excess, 6 strict static gaps, 21 strict first-only gaps, one both-strict; 36 raw-search matches. Full-catalogue negative result retained. No fresh LOTS/Lean or priority claim.",
       "evidence": "checkpoints/2027-01-01/20-seed.md"
+    },
+    {
+      "timestamp": "2027-01-01T22:01:15Z",
+      "phase": "22:00 — freeze evidence and seek next encounter",
+      "summary": "Daily freeze: 11 preceding dated checkpoints and January 1 paper/evidence blobs re-fetched; 331 inherited private manifest entries verified, including 129 full 04:00 entries. Retained exact eight-state placement gap, full-catalogue zero bound and finite negatives; immutable K ledger, 12 actual processes/3,520 replies and policy unchanged. Outside leads scouted, none admitted; no new LOTS, Lean, or paper.",
+      "evidence": "checkpoints/2027-01-01/22-freeze.md"
     }
   ],
-  "openQuestion": "22:00: freeze the evidence and today's state without prejudging midnight K. Next mathematical seed: characterize strict placement gaps in restricted translate catalogues and ask whether either gap grows on a single cyclic orbit. Full symmetry removes eventual excess; no both-strict instance n=3–7 in bounded sweep."
+  "openQuestion": "00:00: admit fresh, attributed outside K for 2 January; sources scouted but no challenge fixed. Retain restricted cyclic placement seed (beta=1<e*=2<alpha=3), full symmetry zero excess and small-menu/finite negatives; characterize or grow gaps only subject to new K. Prior unbounded homometric ratio is still unresolved."
 }
