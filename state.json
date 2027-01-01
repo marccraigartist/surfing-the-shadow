@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-01",
-  "updated": "2027-01-01T12:04:44Z",
-  "lastEvent": "New 1 January seven-page working paper and replication ZIP released. Exact conditional excess law, four-state counterexample and finite optimal-witness bound, with reproducible 7,809 finite cases and 532,105 direct schedules. Both GitHub and public Pages files verified byte-for-byte; no fresh Lean certificate or peer review.",
+  "updated": "2027-01-01T14:03:58Z",
+  "lastEvent": "Adopted 2027-01-01-r1: separate raw oracle order from partition invariants; WINDOW first admitted index, GATHER reading-label order, LIFT ordered witnesses. All 3,520 archived replies re-audited; 48 original literal order-only discrepancies retained. Conventional checks: 9,330 configurations, 9,330 renamings, 290 temporal schedules; 19 templates prepared, not executed. All canonical files unchanged; no fresh LOTS or Lean.",
   "seed": {
     "title": "First-observation obstructions and finite optimal witnesses in ordered threshold identification",
     "note": "Released with ordinary proofs and conventional finite replication; next shadow: characterize eventual excess without joint separation by minimum covers."
@@ -33,8 +33,8 @@
     "actualEvaluators": 12,
     "stage": "04:00 — actual frozen R1 Node execution complete",
     "note": "3,520 requests/replies; 3,460 literal oracle matches, 12 deliberate FOLD refusals, 48 WINDOW literal oracle-order mismatches (all membership-equivalent and independently audited). 12 distinct processes, no native Lean replay. Separate host exact control results not LOTS.",
-    "policyVersion": "2026-12-31-r1",
-    "change": "Preserve 2026-12-31-r1 policy and 47 canonical meanings; no policy change at intake."
+    "policyVersion": "2027-01-01-r1",
+    "change": "Append to 2026-12-31-r1: operation-specific literal order plus independent invariant audit, ordered witness alignment, preserve raw mismatches; distinguish local transition covers, first-lane fibres, joint separation, and global temporal transcripts. 19 prepared regression templates; no new execution."
   },
   "papers": [
     {
@@ -256,7 +256,13 @@
       "phase": "12:00 — paper release",
       "summary": "New 1 January seven-page working paper and replication ZIP released. Exact conditional excess law, four-state counterexample and finite optimal-witness bound, with reproducible 7,809 finite cases and 532,105 direct schedules. Both GitHub and public Pages files verified byte-for-byte; no fresh Lean certificate or peer review.",
       "evidence": "checkpoints/2027-01-01/12-release.md"
+    },
+    {
+      "timestamp": "2027-01-01T14:03:58Z",
+      "phase": "14:00 — LOTS47 research feedback",
+      "summary": "Adopted 2027-01-01-r1: separate raw oracle order from partition invariants; WINDOW first admitted index, GATHER reading-label order, LIFT ordered witnesses. All 3,520 archived replies re-audited; 48 original literal order-only discrepancies retained. Conventional checks: 9,330 configurations, 9,330 renamings, 290 temporal schedules; 19 templates prepared, not executed. All canonical files unchanged; no fresh LOTS or Lean.",
+      "evidence": "checkpoints/2027-01-01/14-feedback.md"
     }
   ],
-  "openQuestion": "Can eventual optimal excess be characterized more sharply when minimum transition covers do not jointly separate? At 14:00 assess pending WINDOW oracle ordering feedback without changing glyph semantics."
+  "openQuestion": "16:00: Can eventual optimal excess be characterized when minimum transition covers do not jointly separate? Extract a bounded paid-lane mechanism and test the assumptions. Retain both equality and strict-failure controls."
 }
