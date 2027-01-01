@@ -1,0 +1,17 @@
+# 2027-01-01 · 20:00 — preparation of next research seed
+
+A restricted cyclic observation catalogue can exhibit **both strict placement inequalities**, not merely positive eventual excess. This is a finite conventional calculation and direct certificate, not a new paper or a Lean/LOTS computation.
+
+Let the state be u in Z/8Z, transition T(u)=u+1, and binary word w=00000101 (index 0 first). Allow only physical coordinates Q={0,1,3,4,6}; test z reads w(z+u mod 8). Use the noon paper's one-switch threshold model and unit costs, with L>=2 stages. A stage must cover every transition u→T(u). The minimum size is tau=2 and the unique minimum menu G={0,4}; its union J=G does not separate the states. Write beta for the static no-switch relaxation, e* for actual minimum excess above L*tau over all finite schedules, and alpha for the optimum with all excess at the first stage.
+
+The exact values are **beta=1 < e*=2 < alpha=3**.
+
+* A size-three transition cover D={1,3,6} together with G separates the states, proving beta<=1; G alone does not, so beta=1.
+* The ordered three-stage schedule (D,G,D) separates all 24 histories, paying excess 2. For any excess<=1 schedule, either every stage is G (which fails no-switch separation), or exactly one paid size-three cover occurs. There are six such covers. Compress each consecutive run of G to one G stage: a collision in a compressed schedule lifts to a collision in the original by duplicating the reading and moving the threshold consistently. Thus only (G,E), (E,G), (G,E,G) with E a size-three cover need checking. All 18 have collisions in direct transcript enumeration. Hence e*=2.
+* The same compression proves that any first-stage-only schedule with excess<=2 must be represented by (E,G) with E a cover of size 2, 3 or 4. All 12 fail directly. (Q,G) separates all 16 histories and costs excess 3, so alpha=3.
+
+Bounded search: all 64 faithful binary word representatives modulo rotations/complement for 3<=n<=9, and proper coordinate-catalogue representatives modulo rotation, with fixed single-cycle T(u)=u+1. Out of 1,850 candidate catalogues of size at least ceil(log2 n), 815 separated all initial states. Of these, 161 had positive excess, 6 had beta<e*, 21 had e*<alpha, and one had both strict inequalities (the eight-state instance). No both-strict example occurred for n<=7 in this sweep. The inherited saturation computation was used on all 815 cases; an independently searched raw compatible-state representation matched all 36 attempted cases, and direct transcript enumeration independently certifies the eight-state example as above. No probabilistic sampling or novelty/priority claim. No fresh LOTS or Lean invocation.
+
+Negative boundary retained: full faithful cyclic translate catalogues with a commuting transition have zero eventual excess. Also, for a separating restricted catalogue with at most tau+1 tests, beta=e*=alpha: alpha<=1 by putting the full catalogue first; if beta=0, J separates and the zero-excess result applies; otherwise beta>=1. Thus symmetry breaking alone need not cause strict placement costs.
+
+Next seed: seek a structural characterization of when restricted translates witness beta<e*<alpha; test whether either gap can grow with ring length while the transition remains a single translation. The eight-state example is a finite foothold, not an asymptotic theorem. Carry forward the prior ten-state arbitrary-catalogue witness and full-catalogue impossibility. Source intake, LOTS policy and glyph register unchanged; no new K before midnight.
