@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-01",
-  "updated": "2027-01-01T14:03:58Z",
-  "lastEvent": "Adopted 2027-01-01-r1: separate raw oracle order from partition invariants; WINDOW first admitted index, GATHER reading-label order, LIFT ordered witnesses. All 3,520 archived replies re-audited; 48 original literal order-only discrepancies retained. Conventional checks: 9,330 configurations, 9,330 renamings, 290 temporal schedules; 19 templates prepared, not executed. All canonical files unchanged; no fresh LOTS or Lean.",
+  "updated": "2027-01-01T16:05:27Z",
+  "lastEvent": "Paid-stage placement shadow: virtual minimum-cover saturation matched exact excess on 8,409 finite contracts, with direct witnesses. A ten-state involution refutes both static sufficiency and all-excess-first: static relaxation 2, actual excess 3, first-only 4. Two 40-history schedules verified; 372 raw budget≤2 states exhausted. Bounded conventional result, no new LOTS/Lean or priority claim.",
   "seed": {
-    "title": "First-observation obstructions and finite optimal witnesses in ordered threshold identification",
-    "note": "Released with ordinary proofs and conventional finite replication; next shadow: characterize eventual excess without joint separation by minimum covers."
+    "title": "The price of placing an encounter",
+    "note": "Paid-stage skeleton with minimum-cover saturation; ten-state strict finite separation β=2, e*=3, α=4. No single-orbit or unbounded result."
   },
   "intake": [
     {
@@ -262,7 +262,13 @@
       "phase": "14:00 — LOTS47 research feedback",
       "summary": "Adopted 2027-01-01-r1: separate raw oracle order from partition invariants; WINDOW first admitted index, GATHER reading-label order, LIFT ordered witnesses. All 3,520 archived replies re-audited; 48 original literal order-only discrepancies retained. Conventional checks: 9,330 configurations, 9,330 renamings, 290 temporal schedules; 19 templates prepared, not executed. All canonical files unchanged; no fresh LOTS or Lean.",
       "evidence": "checkpoints/2027-01-01/14-feedback.md"
+    },
+    {
+      "timestamp": "2027-01-01T16:05:27Z",
+      "phase": "16:00 — extract next shadow",
+      "summary": "Paid-stage placement shadow: virtual minimum-cover saturation matched exact excess on 8,409 finite contracts, with direct witnesses. A ten-state involution refutes both static sufficiency and all-excess-first: static relaxation 2, actual excess 3, first-only 4. Two 40-history schedules verified; 372 raw budget≤2 states exhausted. Bounded conventional result, no new LOTS/Lean or priority claim.",
+      "evidence": "checkpoints/2027-01-01/16-shadow.md"
     }
   ],
-  "openQuestion": "16:00: Can eventual optimal excess be characterized when minimum transition covers do not jointly separate? Extract a bounded paid-lane mechanism and test the assumptions. Retain both equality and strict-failure controls."
+  "openQuestion": "18:00: Which matching White Room observation/repair contracts permit transfer of the minimum-cover saturation and paid-placement obstruction? Longer-term: characterize when β<e*<α, and whether either gap can grow in the single cyclic orbit translate-catalogue model."
 }
