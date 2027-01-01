@@ -1,0 +1,19 @@
+# 1 January 2027 — 18:00 transfer: symmetry removes eventual excess
+
+This checkpoint continues the one-transition, unit-cost fixed-menu model of the [1 January working paper](../../papers/2027-01-01-ordered-threshold.pdf) and the [16:00 checkpoint](16-shadow.md). It is a bounded ordinary proof and conventional finite replication, not a new paper or Lean certificate.
+
+## Exact scope: complete cyclic translate catalogues
+
+Let a finite group of symmetries act on the states by permutations commuting with the known fixed-point-free transition T. Suppose the induced action on the allowed tests (pullback by state permutations) is transitive, and the catalogue separates the states. Translating any minimum transition cover produces another minimum transition cover. Their union J is consequently the whole catalogue: pick any member of one nonempty minimum cover and map it to each test. In particular J separates.
+
+By the conditional excess theorem in the 1 January paper, the eventual excess is e*=rho−tau, with rho the minimum first cover separating common-successor fibres and tau the usual minimum transition cover. When T is a permutation, the fibre condition is vacuous and rho=tau. Thus e*=0, and the static and first-only excess optima beta and alpha are also zero. The theorem is about the eventual optimum over lengths, not every prescribed length or the unrestricted static identification cost.
+
+For a faithful binary word on Z/nZ, all coordinate translates constitute one transitive separating catalogue. T(u)=u+d for any nonzero d commutes with rotations and is a permutation (one cycle if gcd(n,d)=1). If D is one minimum cover, every translated D+a is minimum and their union is all sites. Select p translates with separating union and repeat periodically; the paper's construction succeeds at L>=max(2,3p−2), using exactly L*tau tests. **The placement obstruction from 16:00 cannot have an eventual positive gap in this full-catalogue cyclic model.**
+
+## Why it matters that every translate is allowed
+
+On Z/4Z let the word in index order be 0001, T(u)=u+1, and permit only coordinates {0,1,2}. The restricted catalogue separates all four states, but its unique minimum transition cover is {0,2}, of size 2. Its union cannot distinguish initial states 0 and 2 when neither transitions. Hence no zero-excess schedule exists at any length. The two-stage schedule [{0,1,2},{0,2}] has 8 distinct transcripts and excess 1, proving e*=1. Here beta=alpha=1 too; this is a counterexample to deleting the full-catalogue hypothesis, not a strict paid-placement-gap example.
+
+An independent finite control enumerated faithful binary words modulo rotation and complement for n=2..9 and every nonzero shift step: 436 contracts, of which 315 have a single-cycle transition. Exhaustive minimum-cover search followed by constructive translated schedules directly identified all 31,954 histories. Four previous seed words at lengths 16 and 32 also passed (256, 256, 704, 704 histories respectively); minimum cover sizes for those words are 4, 4, 4, 5. All counts are conventional computations, not a general proof by extrapolation. A separate 20-case phase-marker/invariant-register control checked 760 histories under an abstract reversible-register model.
+
+The symmetry argument does not transport automatically to repair/feedback decisions, variable cost, partial contextual observations or destructive record loss. Those require their own faithful mapping of target, history, admissible tests, timing and resource. The next research seed is a restricted (not full) translate catalogue, or a transition not commuting with the catalogue symmetry, and the question whether strict beta<e*<alpha can survive there. No new LOTS calls, native Lean, glyph or policy changes, external K admission, or claim of priority. Zero additional expenditure.
