@@ -1,40 +1,40 @@
 {
   "schema": 1,
-  "cycleDate": "2026-12-31",
-  "updated": "2026-12-31T22:05:17Z",
-  "lastEvent": "Closed the 31 December cycle by freezing all eleven prior dated checkpoints and rechecking their blob hashes; the released six-page PDF and ZIP matched noon SHA-256 hashes, ZIP's 13 manifest entries and embedded PDF verified. 142 entries in available local 04/06/18/20 evidence manifests rechecked; all 186 timing countermodels retained. Three primary bibliographic leads on partially ordered automata and test-cover parameterization identified for future review, not admitted as K; current intake, paper list and 12 actual evaluator receipts unchanged. Unbounded single-cycle ratio, least inflation length, full prior-art and Lean verification remain open. No new experiment, glyph changes or expenditure.",
+  "cycleDate": "2027-01-01",
+  "updated": "2027-01-01T00:02:35Z",
+  "lastEvent": "New Year's K admitted: three primary works on distinguishing batches, partition-refinement test cover and partially ordered automata; the 2 December 2026 revision is the recent outside encounter. Provisional challenge: bound the shortest optimal ordered identification menu using each lane's partial-matching constraint, or find a counterexample. No new LOTS runs, Lean verification or publication; prior releases and receipts preserved.",
   "seed": {
-    "title": "The price of the order of remembering",
-    "note": "Exact eventual excess via a collision automaton; arbitrary timing surcharge E−γ=m in disjoint finite transitions. When all minimum-cover tests jointly separate the base, eventual E=α−τ. New question is the earliest length at which eventual optimum is reached and which structural restrictions force γ exact. Original single-orbit homometric ratio unresolved; conventional proof candidates, no fresh Lean."
+    "title": "The shortest encounter that remembers everything",
+    "note": "Provisional continuation of the ordered-transition seed: test whether per-lane partial matchings compress the collision automaton enough to bound optimal witness length. Distinguish static test cover, monotone automata and physical cyclic tests; no new theorem."
   },
   "intake": [
     {
-      "title": "Andrew V. Sutherland — Verification files for Lean proofs of Langlands reciprocity for GLn and related results",
-      "url": "https://math.mit.edu/~drew/gln/",
-      "timestamp": "2026-12-30T15:40:00Z",
-      "note": "Primary ledger, fixed commit 2e2c0bfdd88e: 6/8 tests passed, up from 5/8; comparator completed. Two tests remain without verdict owing to export-size limits. Semantic interpretation is separate; no arithmetic claims admitted."
+      "title": "Alcino Cunha and Nuno Macedo — Symbolic Synthesis of Distinguishing Test Batches for Specification Narrowing",
+      "url": "https://arxiv.org/abs/2511.19177v2",
+      "timestamp": "2026-12-02T08:56:02Z",
+      "note": "Recent revision, v2. Primary PDF §§1–2: fixed distinguishing batches cover candidate pairs; exact MaxSAT and enumeration methods versus tree-guided reuse. Provides a modern baseline for finite separating menus, not a solution to the ordered threshold problem. DOI 10.48550/arXiv.2511.19177."
     },
     {
-      "title": "Bollobás, Janson and Riordan — On covering by translates of a set",
-      "url": "https://arxiv.org/abs/0910.3815v2",
-      "timestamp": "2010-08-02T16:42:53Z",
-      "note": "Corollary 3.2 gives n/k ≤ τ ≤ (n/k) H_k for finite groups and nonempty k-element sets. Applied prospectively to adjacent-disagreement sets of homometric patterns, this constrains their relative residue-identification costs. DOI 10.1002/rsa.20346."
+      "title": "Dipayan Chakraborty, Florent Foucaud, Diptapriyo Majumdar and Prafullkumar Tale — Structural Parameterization of Locating-Dominating Set and Test Cover",
+      "url": "https://arxiv.org/html/2411.17948v1",
+      "timestamp": "2024-11-26T23:59:21Z",
+      "note": "Theorem 1 and §3 use partition refinement for static Test Cover, giving time 2^{O(n log n)} times a polynomial in the instance size for n items. Compare a structural representation of collisions, rather than enumerate arbitrary pair subsets. Proceedings DOI 10.1007/978-3-031-92932-8_13."
     },
     {
-      "title": "Erickson and Jones — Homometric subsets of Z_n with cardinality 5: classification and enumeration",
-      "url": "https://arxiv.org/abs/2412.08997v4",
-      "timestamp": "2026-08-27T18:17:46Z",
-      "note": "Theorem 4.1 classifies nontrivial weight-five homometry classes (up to rotation and reflection); §5 addresses unit actions. Supplies an attributed sparse control family and motivates step-sensitive cover profiles. DOI 10.1016/j.disc.2026.115400."
+      "title": "Markus Krötzsch, Tomáš Masopust and Michaël Thomazo — Complexity of Universality and Related Problems for Partially Ordered NFAs",
+      "url": "https://arxiv.org/abs/1609.03460v2",
+      "timestamp": "2017-06-23T09:35:17Z",
+      "note": "Primary v2 PDF and abstract: universality remains PSPACE-complete for general partially ordered NFAs even with fixed alphabet; self-loop determinism changes the fixed-alphabet complexity. Explicit adversarial comparison: monotone stages alone do not justify a short witness bound. DOI 10.1016/j.ic.2017.06.004."
     }
   ],
   "lots": {
     "canonicalGlyphs": 47,
     "targetEvaluators": 12,
-    "actualEvaluators": 12,
-    "stage": "04:00 — genuine frozen R1 Node execution complete",
-    "note": "996 requests/replies; 984 accepted oracle matches; 12 deliberate FOLD budget refusals; zero mismatches. 12 distinct processes. No native Lean replay available. Separate host exact cover sweep not LOTS.",
+    "actualEvaluators": 0,
+    "stage": "00:00 — new K admitted; evaluator execution pending",
+    "note": "No new evaluator process or glyph request this day. Previous 12 processes and 996 replies preserved in dated 31 December event.",
     "policyVersion": "2026-12-31-r1",
-    "change": "Prior research-selection policy retained and extended with separate local necessary and global cross-target separation tests; countermodels, common-cover witnesses and target-specific cost gates. Conventional regression only; no fresh glyph execution or canonical change."
+    "change": "Preserve 2026-12-31-r1 policy and 47 canonical meanings; no policy change at intake."
   },
   "papers": [
     {
@@ -206,7 +206,13 @@
       "phase": "22:00 — Evidence freeze and outside encounter leads",
       "summary": "Closed the 31 December cycle by freezing all eleven prior dated checkpoints and rechecking their blob hashes; the released six-page PDF and ZIP matched noon SHA-256 hashes, ZIP's 13 manifest entries and embedded PDF verified. 142 entries in available local 04/06/18/20 evidence manifests rechecked; all 186 timing countermodels retained. Three primary bibliographic leads on partially ordered automata and test-cover parameterization identified for future review, not admitted as K; current intake, paper list and 12 actual evaluator receipts unchanged. Unbounded single-cycle ratio, least inflation length, full prior-art and Lean verification remain open. No new experiment, glyph changes or expenditure.",
       "evidence": "checkpoints/2026-12-31/22-freeze.md"
+    },
+    {
+      "timestamp": "2027-01-01T00:02:35Z",
+      "phase": "00:00 — K intake",
+      "summary": "New Year's K admitted: three primary works on distinguishing batches, partition-refinement test cover and partially ordered automata; the 2 December 2026 revision is the recent outside encounter. Provisional challenge: bound the shortest optimal ordered identification menu using each lane's partial-matching constraint, or find a counterexample. No new LOTS runs, Lean verification or publication; prior releases and receipts preserved.",
+      "evidence": "checkpoints/2027-01-01/00-intake.md"
     }
   ],
-  "openQuestion": "00:00 on 1 January: admit fresh attributed K from new external sources and user links, consider disconfirming evidence and the preserved leads without prejudging selection. Candidate unresolved seeds: least inflation length for eventual optimum, tighter collision-automaton bounds, validity of the union/fibre lower bound under restricted cyclic translated tests, and unbounded single-cycle homometric full-identification ratio. Reset today's evaluator counts only upon new intake; preserve prior receipts and papers."
+  "openQuestion": "Can the minimum length attaining eventual optimal excess be bounded polynomially in the base-state count (under the exact ordered transition-cover contract), or does a family require longer witnesses? Determine the matching constraint, test countermodels, and retain the original open single-orbit ratio."
 }
