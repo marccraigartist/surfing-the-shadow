@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-01",
-  "updated": "2027-01-01T00:02:35Z",
-  "lastEvent": "New Year's K admitted: three primary works on distinguishing batches, partition-refinement test cover and partially ordered automata; the 2 December 2026 revision is the recent outside encounter. Provisional challenge: bound the shortest optimal ordered identification menu using each lane's partial-matching constraint, or find a counterexample. No new LOTS runs, Lean verification or publication; prior releases and receipts preserved.",
+  "updated": "2027-01-01T02:04:09Z",
+  "lastEvent": "Selected the minimum-length optimal ordered-identification problem. Candidate upward-closure recurrence suggests a quadratic witness bound; not yet proved. Preregistered 12 frozen R1 inputs, 48 fixed schedules, 3,520 exact requests including 12 intentional refusals, and 90 deterministic host holdouts. Seven evaluator file hashes matched; no new LOTS or Lean execution.",
   "seed": {
     "title": "The shortest encounter that remembers everything",
-    "note": "Provisional continuation of the ordered-transition seed: test whether per-lane partial matchings compress the collision automaton enough to bound optimal witness length. Distinguish static test cover, monotone automata and physical cyclic tests; no new theorem."
+    "note": "Selected problem: the least lane length attaining minimum eventual excess in a fixed ordered single-threshold finite map. Candidate upward-closure collision-state recurrence gives a quadratic witness bound; preregistered for falsification, not yet a theorem."
   },
   "intake": [
     {
@@ -31,8 +31,8 @@
     "canonicalGlyphs": 47,
     "targetEvaluators": 12,
     "actualEvaluators": 0,
-    "stage": "00:00 — new K admitted; evaluator execution pending",
-    "note": "No new evaluator process or glyph request this day. Previous 12 processes and 996 replies preserved in dated 31 December event.",
+    "stage": "02:00 — preregistration complete; execution pending",
+    "note": "12 planned frozen processes, 48 fixed schedules, 3,520 preregistered requests including 12 deliberate refusals; 90 separate host holdouts. Frozen files checked, 0 actual new processes.",
     "policyVersion": "2026-12-31-r1",
     "change": "Preserve 2026-12-31-r1 policy and 47 canonical meanings; no policy change at intake."
   },
@@ -212,7 +212,13 @@
       "phase": "00:00 — K intake",
       "summary": "New Year's K admitted: three primary works on distinguishing batches, partition-refinement test cover and partially ordered automata; the 2 December 2026 revision is the recent outside encounter. Provisional challenge: bound the shortest optimal ordered identification menu using each lane's partial-matching constraint, or find a counterexample. No new LOTS runs, Lean verification or publication; prior releases and receipts preserved.",
       "evidence": "checkpoints/2027-01-01/00-intake.md"
+    },
+    {
+      "timestamp": "2027-01-01T02:04:09Z",
+      "phase": "02:00 — Research encounter",
+      "summary": "Selected the minimum-length optimal ordered-identification problem. Candidate upward-closure recurrence suggests a quadratic witness bound; not yet proved. Preregistered 12 frozen R1 inputs, 48 fixed schedules, 3,520 exact requests including 12 intentional refusals, and 90 deterministic host holdouts. Seven evaluator file hashes matched; no new LOTS or Lean execution.",
+      "evidence": "checkpoints/2027-01-01/02-encounter.md"
     }
   ],
-  "openQuestion": "Can the minimum length attaining eventual optimal excess be bounded polynomially in the base-state count (under the exact ordered transition-cover contract), or does a family require longer witnesses? Determine the matching constraint, test countermodels, and retain the original open single-orbit ratio."
+  "openQuestion": "Does U_next=up(U∩M) faithfully preserve future collision possibility, and can deleting no-change lanes give L*≤max(2,1+4 binom(n,2))? Test raw vs closed exact costs, shortest witnesses, sharpness and counterexamples; single-orbit homometric ratio remains open."
 }
