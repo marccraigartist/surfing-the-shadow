@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-02",
-  "updated": "2027-01-02T08:12:55Z",
-  "lastEvent": "Singleton family theorem survived independent audit. General two-head beta=e* conjecture REFUTED by faithful 16-state five-head translate catalogue: beta=1, e*=alpha=2, explicit collisions for every possible placement. Restricted n=13–16 screen (<=7 heads): 787 equalities, 3 strict gaps; all strict independently verified. No priority or Lean claim.",
+  "updated": "2027-01-02T10:07:49Z",
+  "lastEvent": "New 8-page conventional-proof manuscript and reproducible evidence archive prepared, six Python scripts rerun successfully; exact singleton horizon/placement law and multiplicity-two counterexample retained. PDF rendered and citations audited. No Lean/checker available; no new formal certification, no release yet.",
   "seed": {
     "title": "Two-head cyclic obstruction: conjecture refuted",
     "note": "w=1110001110001000, Q={0,2,4,9,11}, n=16. Unique minimum G={0,2,4}; beta=1, e*=alpha=2 by explicit all-placement collisions. At multiplicity one beta=e*=0; two suffices. Prior singleton family exact horizon theorem survives."
@@ -316,7 +316,13 @@
       "phase": "08:00 — falsification and scope audit",
       "summary": "Singleton family theorem survived independent audit. General two-head beta=e* conjecture REFUTED by faithful 16-state five-head translate catalogue: beta=1, e*=alpha=2, explicit collisions for every possible placement. Restricted n=13–16 screen (<=7 heads): 787 equalities, 3 strict gaps; all strict independently verified. No priority or Lean claim.",
       "evidence": "checkpoints/2027-01-02/08-falsification.md"
+    },
+    {
+      "timestamp": "2027-01-02T10:07:49Z",
+      "phase": "10:00 — manuscript and verification",
+      "summary": "New 8-page conventional-proof manuscript and reproducible evidence archive prepared, six Python scripts rerun successfully; exact singleton horizon/placement law and multiplicity-two counterexample retained. PDF rendered and citations audited. No Lean/checker available; no new formal certification, no release yet.",
+      "evidence": "checkpoints/2027-01-02/10-manuscript.md"
     }
   ],
-  "openQuestion": "General multiplicity-two equality is false. Can the strict gap e*−beta be characterized or amplified within a single faithful cyclic translate orbit? At 10:00 prepare exact theorem and counterexample manuscript; verify conventional proof and formal claims only if actual tools available. No minimal-period or priority claim."
+  "openQuestion": "Can the strict gap e*−beta be characterized or amplified within a single faithful cyclic translate orbit with at most two changed heads per transition? At 12:00 release prepared new working manuscript and replication package only if delivery can be verified. No Lean, minimum-period or priority claim."
 }
