@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-02",
-  "updated": "2027-01-02T10:07:49Z",
-  "lastEvent": "New 8-page conventional-proof manuscript and reproducible evidence archive prepared, six Python scripts rerun successfully; exact singleton horizon/placement law and multiplicity-two counterexample retained. PDF rendered and citations audited. No Lean/checker available; no new formal certification, no release yet.",
+  "updated": "2027-01-02T12:07:24Z",
+  "lastEvent": "New eight-page working paper and replication ZIP published; both public main-branch binaries read back byte-identical. Exact singleton horizon costs and unbounded placement gap; explicit multiplicity-two all-horizon obstruction with static excess 1 and ordered excess 2. Conventional proofs, six rerun scripts, no Lean certification or peer review. Pages HTTP serving not independently confirmed.",
   "seed": {
     "title": "Two-head cyclic obstruction: conjecture refuted",
     "note": "w=1110001110001000, Q={0,2,4,9,11}, n=16. Unique minimum G={0,2,4}; beta=1, e*=alpha=2 by explicit all-placement collisions. At multiplicity one beta=e*=0; two suffices. Prior singleton family exact horizon theorem survives."
@@ -68,6 +68,14 @@
       "summary": "For a fixed one-transition observation model, the eventual excess is exactly ρ−τ when minimum covers jointly separate. A four-state example gives strict inequality without the condition; shortest optimal witnesses have a finite bound, while zero excess permits unbounded length across a family. Ordinary proofs and 7,809 finite instances; no Lean certificate or priority claim.",
       "pdf": "papers/2027-01-01-ordered-threshold.pdf",
       "proof": "papers/2027-01-01-ordered-threshold-evidence.zip"
+    },
+    {
+      "date": "2027-01-02",
+      "status": "Working paper · conventional proofs and finite replication (not Lean-certified)",
+      "title": "Exact horizon costs and a two-head ordering obstruction in cyclic threshold identification",
+      "summary": "Exact singleton-word horizon costs and unbounded first-only placement-excess gap; a faithful 16-state catalogue with at most two changed heads per transition has static excess 1 and ordered excess 2 at every horizon. At multiplicity one both vanish. Conventional proofs and six deterministic replication scripts; no Lean certificate, minimality or priority claim.",
+      "pdf": "papers/2027-01-02-cyclic-threshold.pdf",
+      "proof": "papers/2027-01-02-cyclic-threshold-evidence.zip"
     }
   ],
   "events": [
@@ -322,7 +330,13 @@
       "phase": "10:00 — manuscript and verification",
       "summary": "New 8-page conventional-proof manuscript and reproducible evidence archive prepared, six Python scripts rerun successfully; exact singleton horizon/placement law and multiplicity-two counterexample retained. PDF rendered and citations audited. No Lean/checker available; no new formal certification, no release yet.",
       "evidence": "checkpoints/2027-01-02/10-manuscript.md"
+    },
+    {
+      "timestamp": "2027-01-02T12:07:24Z",
+      "phase": "12:00 — scholarly release",
+      "summary": "New eight-page working paper and replication ZIP published; both public main-branch binaries read back byte-identical. Exact singleton horizon costs and unbounded placement gap; explicit multiplicity-two all-horizon obstruction with static excess 1 and ordered excess 2. Conventional proofs, six rerun scripts, no Lean certification or peer review. Pages HTTP serving not independently confirmed.",
+      "evidence": "checkpoints/2027-01-02/12-release.md"
     }
   ],
-  "openQuestion": "Can the strict gap e*−beta be characterized or amplified within a single faithful cyclic translate orbit with at most two changed heads per transition? At 12:00 release prepared new working manuscript and replication package only if delivery can be verified. No Lean, minimum-period or priority claim."
+  "openQuestion": "Can the strict gap e*−beta be characterized or amplified within a single faithful cyclic translate orbit with at most two changed heads per transition? At 14:00 feed this obstruction into the LOTS research repertoire without glyph changes; keep the placement gap alpha−e* distinct. No minimality or priority claim."
 }
