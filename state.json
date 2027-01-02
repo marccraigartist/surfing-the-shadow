@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-02",
-  "updated": "2027-01-02T14:04:43Z",
-  "lastEvent": "LOTS research policy 2027-01-02-r1 appended: require complete cross-threshold history-pair coverage and test replacement menus, keeping static, ordered and first-only excess distinct. Ordinary reference checks found within-threshold injectivity but global collision in all 54 selected strict-case placements. 411 proposed regressions (407 legal, 4 planned refusals), not executed; seven frozen hashes verified. Prior evaluator counts unchanged.",
+  "updated": "2027-01-02T16:13:29Z",
+  "lastEvent": "Preliminary conventional overlapping-block bound e* ≤ 3 beta − c1 − c2, with c1,c2 the largest paid excesses of a static optimum (missing costs zero). Thus beta=1 implies e*≤2, sharp in the strict examples; unbounded e*−beta requires growing beta. Recomputed 790 prior catalogues: all 286 positive-beta optima selected one paid menu. 800 construction checks, 55,321 history rows; all injective. No new LOTS or Lean calls, no policy or paper update.",
   "seed": {
     "title": "Two-head cyclic obstruction: conjecture refuted",
     "note": "w=1110001110001000, Q={0,2,4,9,11}, n=16. Unique minimum G={0,2,4}; beta=1, e*=alpha=2 by explicit all-placement collisions. At multiplicity one beta=e*=0; two suffices. Prior singleton family exact horizon theorem survives."
@@ -342,7 +342,13 @@
       "phase": "14:00 — LOTS research feedback",
       "summary": "LOTS research policy 2027-01-02-r1 appended: require complete cross-threshold history-pair coverage and test replacement menus, keeping static, ordered and first-only excess distinct. Ordinary reference checks found within-threshold injectivity but global collision in all 54 selected strict-case placements. 411 proposed regressions (407 legal, 4 planned refusals), not executed; seven frozen hashes verified. Prior evaluator counts unchanged.",
       "evidence": "checkpoints/2027-01-02/14-feedback.md"
+    },
+    {
+      "timestamp": "2027-01-02T16:13:29Z",
+      "phase": "16:00 — next shadow",
+      "summary": "Preliminary conventional overlapping-block bound e* ≤ 3 beta − c1 − c2, with c1,c2 the largest paid excesses of a static optimum (missing costs zero). Thus beta=1 implies e*≤2, sharp in the strict examples; unbounded e*−beta requires growing beta. Recomputed 790 prior catalogues: all 286 positive-beta optima selected one paid menu. 800 construction checks, 55,321 history rows; all injective. No new LOTS or Lean calls, no policy or paper update.",
+      "evidence": "checkpoints/2027-01-02/16-shadow.md"
     }
   ],
-  "openQuestion": "Can the strict gap e*−beta be characterized or amplified within a single faithful cyclic translate orbit with at most two changed heads per transition? At 16:00 isolate the next limitation; do not conflate alpha−e* and e*−beta. No minimality or priority claim."
+  "openQuestion": "Single faithful cyclic translate orbit, d≤2: must some static optimum use at most two paid covers (or even one)? If not, construct a counterexample. Is e*≤2 beta universal here? Unbounded e*−beta requires unbounded beta; alpha−e* is a separate known placement gap. At 18:00 transfer only under matching assumptions."
 }
