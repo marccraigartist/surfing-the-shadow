@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-02",
-  "updated": "2027-01-02T00:11:21Z",
-  "lastEvent": "New K: recent single-track Gray-code manuscript v3 (mirror of author text), original 1999 structural paper, and 2011 identifying-code comparison. Seek whether local change multiplicity at most two permits a strict static-to-ordered excess gap in restricted cyclic translates. Prior exact eight-state witness and negatives preserved; no new evaluator process, formal proof or paper.",
+  "updated": "2027-01-02T02:05:17Z",
+  "lastEvent": "Selected the two-head boundary question. Reconstructed source 60-row/six-head single-track control; prior strict eight-state witness has maximum change multiplicity three. Structural screen found 501 eligible catalogues n=3–12, 74 with nonseparating minimum-cover union; froze 12 request streams, 61 fixed schedules and 1,859 planned requests (20 intentional refusals), plus separately bounded host controls. No target optimum, fresh evaluator or Lean proof.",
   "seed": {
-    "title": "Single-track boundary multiplicity and ordered excess",
-    "note": "Carry prior eight-state beta=1 < e*=2 < alpha=3 witness; restrict faithful cyclic translates to nonempty transition supports D(u) of size at most two. Local transition cover becomes vertex cover with forced singleton heads."
+    "title": "Two-head boundary: ordered vs static excess",
+    "note": "501 structurally eligible models n=3–12; 74 have nonseparating J. Source 60-state one-change control verified as input, prior strict eight-state witness outside bound at max change three. 12 streams and 61 schedules frozen."
   },
   "intake": [
     {
@@ -31,8 +31,8 @@
     "canonicalGlyphs": 47,
     "targetEvaluators": 12,
     "actualEvaluators": 0,
-    "stage": "00:00 — K admitted; new evaluator phase pending",
-    "note": "No new evaluator process or reply on 2 January yet; prior day's real 12 processes and 3,520 replies retained in historical events and freeze checkpoint.",
+    "stage": "02:00 — finite experiment preregistered",
+    "note": "1,859 planned requests across 12 processes; 1,839 expected legal and 20 intended refusals, 19 inherited order regressions. No process executed yet; no Lean replay.",
     "policyVersion": "2027-01-01-r1",
     "change": "Append to 2026-12-31-r1: operation-specific literal order plus independent invariant audit, ordered witness alignment, preserve raw mismatches; distinguish local transition covers, first-lane fibres, joint separation, and global temporal transcripts. 19 prepared regression templates; no new execution."
   },
@@ -292,6 +292,12 @@
       "phase": "00:00 — outside encounter / K intake",
       "summary": "New K: recent single-track Gray-code manuscript v3 (mirror of author text), original 1999 structural paper, and 2011 identifying-code comparison. Seek whether local change multiplicity at most two permits a strict static-to-ordered excess gap in restricted cyclic translates. Prior exact eight-state witness and negatives preserved; no new evaluator process, formal proof or paper.",
       "evidence": "checkpoints/2027-01-02/00-intake.md"
+    },
+    {
+      "timestamp": "2027-01-02T02:05:17Z",
+      "phase": "02:00 — encounter and preregistration",
+      "summary": "Selected the two-head boundary question. Reconstructed source 60-row/six-head single-track control; prior strict eight-state witness has maximum change multiplicity three. Structural screen found 501 eligible catalogues n=3–12, 74 with nonseparating minimum-cover union; froze 12 request streams, 61 fixed schedules and 1,859 planned requests (20 intentional refusals), plus separately bounded host controls. No target optimum, fresh evaluator or Lean proof.",
+      "evidence": "checkpoints/2027-01-02/02-encounter.md"
     }
   ],
   "openQuestion": "For faithful separating restricted cyclic translates with T(u)=u+1 and 1<=|D(u)|<=2, must static beta equal ordered e*, or can beta<e* occur? Preserve unrestricted ring and homometric single-orbit questions separately."
