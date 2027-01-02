@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-02",
-  "updated": "2027-01-02T12:07:24Z",
-  "lastEvent": "New eight-page working paper and replication ZIP published; both public main-branch binaries read back byte-identical. Exact singleton horizon costs and unbounded placement gap; explicit multiplicity-two all-horizon obstruction with static excess 1 and ordered excess 2. Conventional proofs, six rerun scripts, no Lean certification or peer review. Pages HTTP serving not independently confirmed.",
+  "updated": "2027-01-02T14:04:43Z",
+  "lastEvent": "LOTS research policy 2027-01-02-r1 appended: require complete cross-threshold history-pair coverage and test replacement menus, keeping static, ordered and first-only excess distinct. Ordinary reference checks found within-threshold injectivity but global collision in all 54 selected strict-case placements. 411 proposed regressions (407 legal, 4 planned refusals), not executed; seven frozen hashes verified. Prior evaluator counts unchanged.",
   "seed": {
     "title": "Two-head cyclic obstruction: conjecture refuted",
     "note": "w=1110001110001000, Q={0,2,4,9,11}, n=16. Unique minimum G={0,2,4}; beta=1, e*=alpha=2 by explicit all-placement collisions. At multiplicity one beta=e*=0; two suffices. Prior singleton family exact horizon theorem survives."
@@ -33,8 +33,8 @@
     "actualEvaluators": 12,
     "stage": "04:00 — actual frozen canonical execution complete",
     "note": "12 distinct R1 Node processes, 1,859 replies: 1,839 legal literal oracle matches, 20 exact planned refusals, zero mismatches; 88 WINDOW invariant checks passed. No native Lean replay.",
-    "policyVersion": "2027-01-01-r1",
-    "change": "Append to 2026-12-31-r1: operation-specific literal order plus independent invariant audit, ordered witness alignment, preserve raw mismatches; distinguish local transition covers, first-lane fibres, joint separation, and global temporal transcripts. 19 prepared regression templates; no new execution."
+    "policyVersion": "2027-01-02-r1",
+    "change": "Append to 2027-01-01-r1: complete cross-threshold history-pair coverage (or label partial), exact mixed-panel collisions, replacement-menu tests and separate beta/e*/alpha/F_L. Added 411 proposed regression requests; previous 19 retained. Ordinary reference validation only, no new glyph calls. Canon 47 unchanged."
   },
   "papers": [
     {
@@ -336,7 +336,13 @@
       "phase": "12:00 — scholarly release",
       "summary": "New eight-page working paper and replication ZIP published; both public main-branch binaries read back byte-identical. Exact singleton horizon costs and unbounded placement gap; explicit multiplicity-two all-horizon obstruction with static excess 1 and ordered excess 2. Conventional proofs, six rerun scripts, no Lean certification or peer review. Pages HTTP serving not independently confirmed.",
       "evidence": "checkpoints/2027-01-02/12-release.md"
+    },
+    {
+      "timestamp": "2027-01-02T14:04:43Z",
+      "phase": "14:00 — LOTS research feedback",
+      "summary": "LOTS research policy 2027-01-02-r1 appended: require complete cross-threshold history-pair coverage and test replacement menus, keeping static, ordered and first-only excess distinct. Ordinary reference checks found within-threshold injectivity but global collision in all 54 selected strict-case placements. 411 proposed regressions (407 legal, 4 planned refusals), not executed; seven frozen hashes verified. Prior evaluator counts unchanged.",
+      "evidence": "checkpoints/2027-01-02/14-feedback.md"
     }
   ],
-  "openQuestion": "Can the strict gap e*−beta be characterized or amplified within a single faithful cyclic translate orbit with at most two changed heads per transition? At 14:00 feed this obstruction into the LOTS research repertoire without glyph changes; keep the placement gap alpha−e* distinct. No minimality or priority claim."
+  "openQuestion": "Can the strict gap e*−beta be characterized or amplified within a single faithful cyclic translate orbit with at most two changed heads per transition? At 16:00 isolate the next limitation; do not conflate alpha−e* and e*−beta. No minimality or priority claim."
 }
