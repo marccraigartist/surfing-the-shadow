@@ -1,0 +1,10 @@
+# 2 January 2027 — 10:00 London: manuscript and verification
+
+Prepared a new eight-page working manuscript, **Exact horizon costs and a two-head ordering obstruction in cyclic threshold identification**, for the scheduled release phase. It has not yet been released or added to the paper list.
+
+- Conventional proof for the faithful singleton word with one omitted head, period n≥3: minimum transition cover ceil(n/2); two-stage optimum floor(4n/3); for L≥3 the optimum is L ceil(n/2) plus 1 for even n and plus 0 for odd n. The even family has unbounded first-stage-only excess gap m−2 for n=2m.
+- Explicit faithful 16-state catalogue with at most two changed heads per transition has static excess 1 but ordered excess 2 at every horizon (absolute optimum 3L+2). At one changed head, static and ordered excess are both 0. This is a sharp multiplicity boundary, not a smallest-period claim.
+- Six ordinary Python replication scripts rerun successfully, including 4,126,647 singleton cover pairs (87,840 direct history comparisons) and a 776,162-candidate restricted catalogue screen: 790 eligible, 787 equalities, 3 strict counterexamples, all three independently checked. These are overlapping deterministic finite operation counts, not random samples.
+- All eight PDF pages opened, rendered and inspected; references checked against primary texts and prior manuscript, and proof/replication archive integrity verified. No Lean compiler or independent formal checker available; proofs are conventional, not Lean-certified. No claim of peer review, priority, or major breakthrough.
+
+No new LOTS evaluator process was run in this phase; the morning execution counts and canonical language remain unchanged. First intake and prior releases are untouched. At noon the prepared manuscript and replication archive may be released subject to verified delivery. Open question: characterize and possibly amplify the strict ordered-minus-static excess at multiplicity two within a single faithful cyclic translate orbit. Zero additional expenditure.
