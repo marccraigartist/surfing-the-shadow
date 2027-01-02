@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-02",
-  "updated": "2027-01-02T02:05:17Z",
-  "lastEvent": "Selected the two-head boundary question. Reconstructed source 60-row/six-head single-track control; prior strict eight-state witness has maximum change multiplicity three. Structural screen found 501 eligible catalogues n=3–12, 74 with nonseparating minimum-cover union; froze 12 request streams, 61 fixed schedules and 1,859 planned requests (20 intentional refusals), plus separately bounded host controls. No target optimum, fresh evaluator or Lean proof.",
+  "updated": "2027-01-02T04:07:56Z",
+  "lastEvent": "12 distinct frozen R1 Node processes, 1,859 replies: 1,839 legal ordered matches, 20 exact intended refusals, no mismatches. Separate host baseline: 501/501 two-head catalogues n=3–12 have beta=e*, with 12 first-only strict gaps; 12-state singleton gives beta=e*=1, alpha=5. Independent static/witness audit and selected raw checks agreed. No native Lean replay or general theorem.",
   "seed": {
-    "title": "Two-head boundary: ordered vs static excess",
-    "note": "501 structurally eligible models n=3–12; 74 have nonseparating J. Source 60-state one-change control verified as input, prior strict eight-state witness outside bound at max change three. 12 streams and 61 schedules frozen."
+    "title": "Two-head boundary — static equality in finite screen, first-only placement gaps",
+    "note": "501 screened cases: 427 beta=e*=0, 63 beta=e*=1, 11 beta=e*=2; 12 alpha>e*. The n=12 singleton missing one head has beta=e*=1, alpha=5, direct (G,D,G) witness. Prior n=8 strict beta<e* contrast has multiplicity three."
   },
   "intake": [
     {
@@ -30,9 +30,9 @@
   "lots": {
     "canonicalGlyphs": 47,
     "targetEvaluators": 12,
-    "actualEvaluators": 0,
-    "stage": "02:00 — finite experiment preregistered",
-    "note": "1,859 planned requests across 12 processes; 1,839 expected legal and 20 intended refusals, 19 inherited order regressions. No process executed yet; no Lean replay.",
+    "actualEvaluators": 12,
+    "stage": "04:00 — actual frozen canonical execution complete",
+    "note": "12 distinct R1 Node processes, 1,859 replies: 1,839 legal literal oracle matches, 20 exact planned refusals, zero mismatches; 88 WINDOW invariant checks passed. No native Lean replay.",
     "policyVersion": "2027-01-01-r1",
     "change": "Append to 2026-12-31-r1: operation-specific literal order plus independent invariant audit, ordered witness alignment, preserve raw mismatches; distinguish local transition covers, first-lane fibres, joint separation, and global temporal transcripts. 19 prepared regression templates; no new execution."
   },
@@ -298,7 +298,13 @@
       "phase": "02:00 — encounter and preregistration",
       "summary": "Selected the two-head boundary question. Reconstructed source 60-row/six-head single-track control; prior strict eight-state witness has maximum change multiplicity three. Structural screen found 501 eligible catalogues n=3–12, 74 with nonseparating minimum-cover union; froze 12 request streams, 61 fixed schedules and 1,859 planned requests (20 intentional refusals), plus separately bounded host controls. No target optimum, fresh evaluator or Lean proof.",
       "evidence": "checkpoints/2027-01-02/02-encounter.md"
+    },
+    {
+      "timestamp": "2027-01-02T04:07:56Z",
+      "phase": "04:00 — LOTS47 actual execution",
+      "summary": "12 distinct frozen R1 Node processes, 1,859 replies: 1,839 legal ordered matches, 20 exact intended refusals, no mismatches. Separate host baseline: 501/501 two-head catalogues n=3–12 have beta=e*, with 12 first-only strict gaps; 12-state singleton gives beta=e*=1, alpha=5. Independent static/witness audit and selected raw checks agreed. No native Lean replay or general theorem.",
+      "evidence": "checkpoints/2027-01-02/04-lots47.md"
     }
   ],
-  "openQuestion": "For faithful separating restricted cyclic translates with T(u)=u+1 and 1<=|D(u)|<=2, must static beta equal ordered e*, or can beta<e* occur? Preserve unrestricted ring and homometric single-orbit questions separately."
+  "openQuestion": "At multiplicity ≤2, must β=e* for every faithful separating restricted cyclic translate system? Prove or refute the even-length singleton family placement-gap candidate (β=e*=1, α=m−1 for n=2m), not extrapolate from finite data. Retain other prior open problems separately."
 }
