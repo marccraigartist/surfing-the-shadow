@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "cycleDate": "2027-01-02",
-  "updated": "2027-01-02T04:07:56Z",
-  "lastEvent": "12 distinct frozen R1 Node processes, 1,859 replies: 1,839 legal ordered matches, 20 exact intended refusals, no mismatches. Separate host baseline: 501/501 two-head catalogues n=3–12 have beta=e*, with 12 first-only strict gaps; 12-state singleton gives beta=e*=1, alpha=5. Independent static/witness audit and selected raw checks agreed. No native Lean replay or general theorem.",
+  "updated": "2027-01-02T06:06:09Z",
+  "lastEvent": "Conventional proof of exact singleton-minus-one-head family: F2=floor(4n/3), FL=L ceil(n/2)+[n even] for L>=3; beta=e*=[n even], alpha=m-1 for n=2m and 0 for odd n. Unbounded first-only excess gap; finite cover pair/direct transcript checks passed. General two-head equality remains open; no new Lean or LOTS execution.",
   "seed": {
-    "title": "Two-head boundary — static equality in finite screen, first-only placement gaps",
-    "note": "501 screened cases: 427 beta=e*=0, 63 beta=e*=1, 11 beta=e*=2; 12 alpha>e*. The n=12 singleton missing one head has beta=e*=1, alpha=5, direct (G,D,G) witness. Prior n=8 strict beta<e* contrast has multiplicity three."
+    "title": "Exact singleton catalogue horizon and placement theorem",
+    "note": "For n>=3 and one missing translate head, tau=ceil(n/2), F2=floor(4n/3), FL=L tau+[n even] (L>=3); beta=e*=[n even], alpha=m-1 (n=2m), 0 for odd n. Even placement gap m-2 is unbounded. Conventional proof and deterministic checks; no universal claim."
   },
   "intake": [
     {
@@ -304,7 +304,13 @@
       "phase": "04:00 — LOTS47 actual execution",
       "summary": "12 distinct frozen R1 Node processes, 1,859 replies: 1,839 legal ordered matches, 20 exact intended refusals, no mismatches. Separate host baseline: 501/501 two-head catalogues n=3–12 have beta=e*, with 12 first-only strict gaps; 12-state singleton gives beta=e*=1, alpha=5. Independent static/witness audit and selected raw checks agreed. No native Lean replay or general theorem.",
       "evidence": "checkpoints/2027-01-02/04-lots47.md"
+    },
+    {
+      "timestamp": "2027-01-02T06:06:09Z",
+      "phase": "06:00 — theorem construction",
+      "summary": "Conventional proof of exact singleton-minus-one-head family: F2=floor(4n/3), FL=L ceil(n/2)+[n even] for L>=3; beta=e*=[n even], alpha=m-1 for n=2m and 0 for odd n. Unbounded first-only excess gap; finite cover pair/direct transcript checks passed. General two-head equality remains open; no new Lean or LOTS execution.",
+      "evidence": "checkpoints/2027-01-02/06-theorem.md"
     }
   ],
-  "openQuestion": "At multiplicity ≤2, must β=e* for every faithful separating restricted cyclic translate system? Prove or refute the even-length singleton family placement-gap candidate (β=e*=1, α=m−1 for n=2m), not extrapolate from finite data. Retain other prior open problems separately."
+  "openQuestion": "At multiplicity <=2 must beta=e* for every faithful separating restricted cyclic translate system? Singleton family now proved for all n>=3; 08:00 falsify exact horizon/parity/placement results, audit priority and seek other shapes without extrapolating. Retain prior open problems separately."
 }
